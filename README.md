@@ -8,7 +8,20 @@ The connector geometry and 107.95 × 25.4 mm outline come from the established [
 
 The current silkscreen uses JMC branding only, a generic FPM title, and pin/face labels on both sides. The JMC logo has equal 0.65 mm clearance from the upper and right board edges.
 
-## Files and validation
+## Board preview
+
+**Front** · Eight DRAM positions for the 4 MB build.
+
+![Front of the X1 SIMM PCB, showing the JMC logo and pin labels](previews/appearance-front.png)
+
+**Rear** · Eight additional DRAM positions for the 8 MB build.
+
+![Rear of the X1 SIMM PCB, showing population and link settings](previews/appearance-rear.png)
+
+## Downloads and validation
+
+The [X1 prototype release](https://github.com/HoodPaul/72pin-fpm-simm-1mx4/releases/tag/X1) provides the full KiCad project ZIP and the JLCPCB bare-board fabrication ZIP.
+
 
 Use `manufacturing/FPM4x8-SIMM-X1-JLCPCB.zip` for JLCPCB bare-board upload. Read `FABRICATION.md` and `validation/RELEASE-REVIEW.md` before approving CAM. This repository includes the native KiCad source, local libraries, both BOMs, a schematic PDF and populated and unpopulated board previews.
 
