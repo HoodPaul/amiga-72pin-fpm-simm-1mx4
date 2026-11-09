@@ -1,0 +1,1 @@
+(fp_lib_table (lib (name "FPM4x8") (type "KiCad") (uri "${KIPRJMOD}/FPM4x8.pretty") (options "") (descr "Project-local footprints")))

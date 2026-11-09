@@ -1,0 +1,53 @@
+PASS: 45 checks passed; 0 failures.
+
+Exact native non-silkscreen/non-title comparison, saved zone preservation and requested silk placement. No hardware test implied.
+
+PASS Every non-silkscreen/non-title native form is byte-for-byte identical
+PASS All footprint forms preserved exactly (43)
+PASS All segment forms preserved exactly (2192)
+PASS All via forms preserved exactly (409)
+PASS All zone forms preserved exactly (2)
+PASS All general forms preserved exactly (1)
+PASS All layers forms preserved exactly (1)
+PASS All setup forms preserved exactly (1)
+PASS All net forms preserved exactly (60)
+PASS All 13 outline, notch and retaining-hole forms preserved exactly
+PASS Expected 13 Edge.Cuts forms retained
+PASS All 516 physical footprint pads retained
+PASS Routing remains 2192 tracks and 409 vias
+PASS Both saved filled copper zones retained
+PASS No UK Computing or AMIGA text on either silkscreen
+PASS Only the 76 JMC silkscreen polygons remain; all five UK polygons removed
+PASS JMC artwork has equal 0.65 mm top/right edge margins
+PASS JMC remains on the front silkscreen
+PASS Exactly one '1' label on F.SilkS
+PASS F.SilkS pin 1 label aligned with its actual contact
+PASS F.SilkS pin 1 text face orientation correct
+PASS Exactly one '72' label on F.SilkS
+PASS F.SilkS pin 72 label aligned with its actual contact
+PASS F.SilkS pin 72 text face orientation correct
+PASS Exactly one '1' label on B.SilkS
+PASS B.SilkS pin 1 label aligned with its actual contact
+PASS B.SilkS pin 1 text face orientation correct
+PASS Exactly one '72' label on B.SilkS
+PASS B.SilkS pin 72 label aligned with its actual contact
+PASS B.SilkS pin 72 text face orientation correct
+PASS Exactly one 'Front' label on F.SilkS
+PASS Front end label outside contact 72
+PASS Front label reads correctly when viewing that face
+PASS Exactly one 'Rear' label on B.SilkS
+PASS Rear end label outside contact 72
+PASS Rear label reads correctly when viewing that face
+PASS Manufacturing payload unchanged: FPM4x8-SIMM-F_Cu.gtl
+PASS Manufacturing payload unchanged: FPM4x8-SIMM-In1_Cu.g1
+PASS Manufacturing payload unchanged: FPM4x8-SIMM-In2_Cu.g2
+PASS Manufacturing payload unchanged: FPM4x8-SIMM-B_Cu.gbl
+PASS Manufacturing payload unchanged: FPM4x8-SIMM-F_Mask.gts
+PASS Manufacturing payload unchanged: FPM4x8-SIMM-B_Mask.gbs
+PASS Manufacturing payload unchanged: FPM4x8-SIMM-Edge_Cuts.gm1
+PASS Manufacturing payload unchanged: FPM4x8-SIMM-PTH.drl
+PASS Manufacturing payload unchanged: FPM4x8-SIMM-NPTH.drl
+
+
+Before SHA-256: ac32ad063d27872d0ef00ae9cfcabdbb3c82738c24227ffcf16978be1fe3f8ba
+After SHA-256: d38b3695380e1cc3297295a32903697c77cc66b4ba8d973d33c7dd38d4d2c2a4

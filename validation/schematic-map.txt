@@ -1,0 +1,3 @@
+KiCad XML netlist checked against design-data.json: 433 connected symbol pins checked; 0 mismatches.
+Independent device pinout, all sixteen data/CAS/RAS mappings, address mapping, power/OE and PD contact assertions passed.
+No-connect connector contacts also checked. This is CAD-only validation.

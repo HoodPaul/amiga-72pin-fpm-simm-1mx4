@@ -1,0 +1,125 @@
+{
+  "status": "PASS",
+  "scope": "Exact native non-silkscreen/non-title comparison, saved zone preservation and requested silk placement. No hardware test implied.",
+  "before": "/workspace/scratch/6bdfe65fd898/FPM4x8-SIMM/source/reference/source/X1-before-silkscreen.kicad_pcb",
+  "after": "/workspace/scratch/6bdfe65fd898/FPM4x8-SIMM/FPM4x8-SIMM.kicad_pcb",
+  "before_sha256": "ac32ad063d27872d0ef00ae9cfcabdbb3c82738c24227ffcf16978be1fe3f8ba",
+  "after_sha256": "d38b3695380e1cc3297295a32903697c77cc66b4ba8d973d33c7dd38d4d2c2a4",
+  "non_silkscreen_native_forms": 2727,
+  "physical_pads": 516,
+  "tracks": 2192,
+  "vias": 409,
+  "filled_zones": 2,
+  "jmc_bounds_mm": [
+    "202.40",
+    "86.250000",
+    "212.30",
+    "88.164065"
+  ],
+  "jmc_top_margin_mm": "0.650000",
+  "jmc_right_margin_mm": "0.65",
+  "passed_checks": [
+    "Every non-silkscreen/non-title native form is byte-for-byte identical",
+    "All footprint forms preserved exactly (43)",
+    "All segment forms preserved exactly (2192)",
+    "All via forms preserved exactly (409)",
+    "All zone forms preserved exactly (2)",
+    "All general forms preserved exactly (1)",
+    "All layers forms preserved exactly (1)",
+    "All setup forms preserved exactly (1)",
+    "All net forms preserved exactly (60)",
+    "All 13 outline, notch and retaining-hole forms preserved exactly",
+    "Expected 13 Edge.Cuts forms retained",
+    "All 516 physical footprint pads retained",
+    "Routing remains 2192 tracks and 409 vias",
+    "Both saved filled copper zones retained",
+    "No UK Computing or AMIGA text on either silkscreen",
+    "Only the 76 JMC silkscreen polygons remain; all five UK polygons removed",
+    "JMC artwork has equal 0.65 mm top/right edge margins",
+    "JMC remains on the front silkscreen",
+    "Exactly one '1' label on F.SilkS",
+    "F.SilkS pin 1 label aligned with its actual contact",
+    "F.SilkS pin 1 text face orientation correct",
+    "Exactly one '72' label on F.SilkS",
+    "F.SilkS pin 72 label aligned with its actual contact",
+    "F.SilkS pin 72 text face orientation correct",
+    "Exactly one '1' label on B.SilkS",
+    "B.SilkS pin 1 label aligned with its actual contact",
+    "B.SilkS pin 1 text face orientation correct",
+    "Exactly one '72' label on B.SilkS",
+    "B.SilkS pin 72 label aligned with its actual contact",
+    "B.SilkS pin 72 text face orientation correct",
+    "Exactly one 'Front' label on F.SilkS",
+    "Front end label outside contact 72",
+    "Front label reads correctly when viewing that face",
+    "Exactly one 'Rear' label on B.SilkS",
+    "Rear end label outside contact 72",
+    "Rear label reads correctly when viewing that face",
+    "Manufacturing payload unchanged: FPM4x8-SIMM-F_Cu.gtl",
+    "Manufacturing payload unchanged: FPM4x8-SIMM-In1_Cu.g1",
+    "Manufacturing payload unchanged: FPM4x8-SIMM-In2_Cu.g2",
+    "Manufacturing payload unchanged: FPM4x8-SIMM-B_Cu.gbl",
+    "Manufacturing payload unchanged: FPM4x8-SIMM-F_Mask.gts",
+    "Manufacturing payload unchanged: FPM4x8-SIMM-B_Mask.gbs",
+    "Manufacturing payload unchanged: FPM4x8-SIMM-Edge_Cuts.gm1",
+    "Manufacturing payload unchanged: FPM4x8-SIMM-PTH.drl",
+    "Manufacturing payload unchanged: FPM4x8-SIMM-NPTH.drl"
+  ],
+  "failures": [],
+  "manufacturing_comparisons": [
+    {
+      "filename": "FPM4x8-SIMM-F_Cu.gtl",
+      "same_payload": true,
+      "before_sha256": "c9a64c7b25cbe018563a06c41b725ea71764b6eeecc78f01c3ad48590a7ab152",
+      "after_sha256": "26081a7de40f3f3e2639b30ae033417438d9ecd0a06d6c25138cc14cfd3d0036"
+    },
+    {
+      "filename": "FPM4x8-SIMM-In1_Cu.g1",
+      "same_payload": true,
+      "before_sha256": "1bf62c938e3779473baf92a548301d04ff4cd387fee404680ab84c2509da5b2a",
+      "after_sha256": "f2d1bdd215d4246ad885e42ca34d693c3250ac174b65a19e1b095f31aa7050a2"
+    },
+    {
+      "filename": "FPM4x8-SIMM-In2_Cu.g2",
+      "same_payload": true,
+      "before_sha256": "84e2286ce3d7d08b09715a468e912a2a7dc977df891ea53189c992458517a59d",
+      "after_sha256": "b07caabe010db5b8e331daca466c8a649832ece09903b2c84b77a75e0294207c"
+    },
+    {
+      "filename": "FPM4x8-SIMM-B_Cu.gbl",
+      "same_payload": true,
+      "before_sha256": "ecd52321663a0d6a7e61aa216784c90c1f83174618d3465d72a45c8000a9b51c",
+      "after_sha256": "fa35eea162fec5654ac1d35068e3c1d05139d8c83ad1caa4ce7d2f9e8577d436"
+    },
+    {
+      "filename": "FPM4x8-SIMM-F_Mask.gts",
+      "same_payload": true,
+      "before_sha256": "1f669dedc3f3a1b893bc4fd3c802ef9a2beb95ef2bfb83bcb8d832f1d78dfcf9",
+      "after_sha256": "147e30f0127f8dd1da0f9a807ecb557ff5d9da13f8a02a247660625b18effa2b"
+    },
+    {
+      "filename": "FPM4x8-SIMM-B_Mask.gbs",
+      "same_payload": true,
+      "before_sha256": "ac7f9c1eb2cb05669642bed141dc0756616c4cc0dcab2f902bf72b7c4018e770",
+      "after_sha256": "9a4d2f1540641ec1c16b8b02198c3e6152e8743bfbf3401bc5f42e6443cbbf0f"
+    },
+    {
+      "filename": "FPM4x8-SIMM-Edge_Cuts.gm1",
+      "same_payload": true,
+      "before_sha256": "a5b9c01cba2e52c7df4ea1ecd751fce0b5ae10979946dec324a3935cd61bc336",
+      "after_sha256": "aff1396248a933e21971143f6ad5e6cbe429785f23d5c6036fe217716acc81b4"
+    },
+    {
+      "filename": "FPM4x8-SIMM-PTH.drl",
+      "same_payload": true,
+      "before_sha256": "a835c0eb16fe2f59b0cd163377e92246b8d92bbcb0adfa3642560ad45a34f768",
+      "after_sha256": "0af2cc3d067f8885ffbb8ca54c990ca8488bf4d2b7aba4b7fb5b8bd830b49481"
+    },
+    {
+      "filename": "FPM4x8-SIMM-NPTH.drl",
+      "same_payload": true,
+      "before_sha256": "6bb57471f122d590b5ad136c325721b2b03468bcf45b9b2d076b1833fb95f1d6",
+      "after_sha256": "01967d6640c799a75b054fec104ff31990e7289b99f45e3d2b1c852eb98ce385"
+    }
+  ]
+}

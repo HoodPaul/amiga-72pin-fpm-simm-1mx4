@@ -1,0 +1,2501 @@
+FPM4x8-SIMM independent native audit
+
+Result: PASS
+KiCad: 9.0.2+dfsg-1
+Checks passed: 2478; failures: 0
+Physical pads: 516; logical pins: 444
+
+Input SHA256:
+/workspace/scratch/6bdfe65fd898/FPM4x8-SIMM/FPM4x8-SIMM.kicad_pcb: d38b3695380e1cc3297295a32903697c77cc66b4ba8d973d33c7dd38d4d2c2a4
+/workspace/scratch/6bdfe65fd898/FPM4x8-SIMM/data/schematic-netlist.xml: 6202f51dfcfd8eb1dd84a0d848c90743ee6e27376fefee6a8fccfdaa9a001012
+/workspace/scratch/6bdfe65fd898/FPM4x8-SIMM/source/reference/source/copper-reference-A6.kicad_pcb: 6cfa72e0f8b486be5644dbfe0fd81b1854d0e7880b6ae8f9a5ce642dc426458b
+
+Scope and limits:
+This audit checks native pad assignments, schematic parity and package/mechanical geometry.
+It does not check completed trace/zone connectivity, shorts, clearance or Gerber equivalence; run final KiCad DRC and fabrication export review separately.
+J-lead pad sizing is a reviewed custom land pattern, not a manufacturer-issued recommended footprint or physical recovered-part measurement.
+Courtyard envelopes cover the published maximum 17.6 mm body length and 8.67 mm lead span; nominal lead pitch is 1.27 mm with the 20/26 central gap.
+No hardware timing, refresh, authenticity, thermal behaviour or A4000 compatibility is established by this audit.
+
+Failures:
+None
+
+Passed checks:
+Unique electrical footprint references
+Exact expected component/reference population
+XML assigns C1.1 only once
+XML assigns C10.1 only once
+XML assigns C11.1 only once
+XML assigns C12.1 only once
+XML assigns C13.1 only once
+XML assigns C14.1 only once
+XML assigns C15.1 only once
+XML assigns C16.1 only once
+XML assigns C2.1 only once
+XML assigns C3.1 only once
+XML assigns C4.1 only once
+XML assigns C5.1 only once
+XML assigns C6.1 only once
+XML assigns C7.1 only once
+XML assigns C8.1 only once
+XML assigns C9.1 only once
+XML assigns CB1.1 only once
+XML assigns CB2.1 only once
+XML assigns J1.10 only once
+XML assigns J1.30 only once
+XML assigns J1.59 only once
+XML assigns R3.1 only once
+XML assigns R4.1 only once
+XML assigns U1.13 only once
+XML assigns U10.13 only once
+XML assigns U11.13 only once
+XML assigns U12.13 only once
+XML assigns U13.13 only once
+XML assigns U14.13 only once
+XML assigns U15.13 only once
+XML assigns U16.13 only once
+XML assigns U2.13 only once
+XML assigns U3.13 only once
+XML assigns U4.13 only once
+XML assigns U5.13 only once
+XML assigns U6.13 only once
+XML assigns U7.13 only once
+XML assigns U8.13 only once
+XML assigns U9.13 only once
+XML assigns J1.12 only once
+XML assigns U1.9 only once
+XML assigns U10.9 only once
+XML assigns U11.9 only once
+XML assigns U12.9 only once
+XML assigns U13.9 only once
+XML assigns U14.9 only once
+XML assigns U15.9 only once
+XML assigns U16.9 only once
+XML assigns U2.9 only once
+XML assigns U3.9 only once
+XML assigns U4.9 only once
+XML assigns U5.9 only once
+XML assigns U6.9 only once
+XML assigns U7.9 only once
+XML assigns U8.9 only once
+XML assigns U9.9 only once
+XML assigns J1.13 only once
+XML assigns U1.10 only once
+XML assigns U10.10 only once
+XML assigns U11.10 only once
+XML assigns U12.10 only once
+XML assigns U13.10 only once
+XML assigns U14.10 only once
+XML assigns U15.10 only once
+XML assigns U16.10 only once
+XML assigns U2.10 only once
+XML assigns U3.10 only once
+XML assigns U4.10 only once
+XML assigns U5.10 only once
+XML assigns U6.10 only once
+XML assigns U7.10 only once
+XML assigns U8.10 only once
+XML assigns U9.10 only once
+XML assigns J1.14 only once
+XML assigns U1.11 only once
+XML assigns U10.11 only once
+XML assigns U11.11 only once
+XML assigns U12.11 only once
+XML assigns U13.11 only once
+XML assigns U14.11 only once
+XML assigns U15.11 only once
+XML assigns U16.11 only once
+XML assigns U2.11 only once
+XML assigns U3.11 only once
+XML assigns U4.11 only once
+XML assigns U5.11 only once
+XML assigns U6.11 only once
+XML assigns U7.11 only once
+XML assigns U8.11 only once
+XML assigns U9.11 only once
+XML assigns J1.15 only once
+XML assigns U1.12 only once
+XML assigns U10.12 only once
+XML assigns U11.12 only once
+XML assigns U12.12 only once
+XML assigns U13.12 only once
+XML assigns U14.12 only once
+XML assigns U15.12 only once
+XML assigns U16.12 only once
+XML assigns U2.12 only once
+XML assigns U3.12 only once
+XML assigns U4.12 only once
+XML assigns U5.12 only once
+XML assigns U6.12 only once
+XML assigns U7.12 only once
+XML assigns U8.12 only once
+XML assigns U9.12 only once
+XML assigns J1.16 only once
+XML assigns U1.14 only once
+XML assigns U10.14 only once
+XML assigns U11.14 only once
+XML assigns U12.14 only once
+XML assigns U13.14 only once
+XML assigns U14.14 only once
+XML assigns U15.14 only once
+XML assigns U16.14 only once
+XML assigns U2.14 only once
+XML assigns U3.14 only once
+XML assigns U4.14 only once
+XML assigns U5.14 only once
+XML assigns U6.14 only once
+XML assigns U7.14 only once
+XML assigns U8.14 only once
+XML assigns U9.14 only once
+XML assigns J1.17 only once
+XML assigns U1.15 only once
+XML assigns U10.15 only once
+XML assigns U11.15 only once
+XML assigns U12.15 only once
+XML assigns U13.15 only once
+XML assigns U14.15 only once
+XML assigns U15.15 only once
+XML assigns U16.15 only once
+XML assigns U2.15 only once
+XML assigns U3.15 only once
+XML assigns U4.15 only once
+XML assigns U5.15 only once
+XML assigns U6.15 only once
+XML assigns U7.15 only once
+XML assigns U8.15 only once
+XML assigns U9.15 only once
+XML assigns J1.18 only once
+XML assigns U1.16 only once
+XML assigns U10.16 only once
+XML assigns U11.16 only once
+XML assigns U12.16 only once
+XML assigns U13.16 only once
+XML assigns U14.16 only once
+XML assigns U15.16 only once
+XML assigns U16.16 only once
+XML assigns U2.16 only once
+XML assigns U3.16 only once
+XML assigns U4.16 only once
+XML assigns U5.16 only once
+XML assigns U6.16 only once
+XML assigns U7.16 only once
+XML assigns U8.16 only once
+XML assigns U9.16 only once
+XML assigns J1.28 only once
+XML assigns U1.17 only once
+XML assigns U10.17 only once
+XML assigns U11.17 only once
+XML assigns U12.17 only once
+XML assigns U13.17 only once
+XML assigns U14.17 only once
+XML assigns U15.17 only once
+XML assigns U16.17 only once
+XML assigns U2.17 only once
+XML assigns U3.17 only once
+XML assigns U4.17 only once
+XML assigns U5.17 only once
+XML assigns U6.17 only once
+XML assigns U7.17 only once
+XML assigns U8.17 only once
+XML assigns U9.17 only once
+XML assigns J1.31 only once
+XML assigns U1.18 only once
+XML assigns U10.18 only once
+XML assigns U11.18 only once
+XML assigns U12.18 only once
+XML assigns U13.18 only once
+XML assigns U14.18 only once
+XML assigns U15.18 only once
+XML assigns U16.18 only once
+XML assigns U2.18 only once
+XML assigns U3.18 only once
+XML assigns U4.18 only once
+XML assigns U5.18 only once
+XML assigns U6.18 only once
+XML assigns U7.18 only once
+XML assigns U8.18 only once
+XML assigns U9.18 only once
+XML assigns J1.32 only once
+XML assigns U1.5 only once
+XML assigns U10.5 only once
+XML assigns U11.5 only once
+XML assigns U12.5 only once
+XML assigns U13.5 only once
+XML assigns U14.5 only once
+XML assigns U15.5 only once
+XML assigns U16.5 only once
+XML assigns U2.5 only once
+XML assigns U3.5 only once
+XML assigns U4.5 only once
+XML assigns U5.5 only once
+XML assigns U6.5 only once
+XML assigns U7.5 only once
+XML assigns U8.5 only once
+XML assigns U9.5 only once
+XML assigns J1.40 only once
+XML assigns U1.23 only once
+XML assigns U10.23 only once
+XML assigns U2.23 only once
+XML assigns U9.23 only once
+XML assigns J1.43 only once
+XML assigns U11.23 only once
+XML assigns U12.23 only once
+XML assigns U3.23 only once
+XML assigns U4.23 only once
+XML assigns J1.41 only once
+XML assigns U13.23 only once
+XML assigns U14.23 only once
+XML assigns U5.23 only once
+XML assigns U6.23 only once
+XML assigns J1.42 only once
+XML assigns U15.23 only once
+XML assigns U16.23 only once
+XML assigns U7.23 only once
+XML assigns U8.23 only once
+XML assigns J1.2 only once
+XML assigns U1.1 only once
+XML assigns U9.1 only once
+XML assigns J1.4 only once
+XML assigns U1.2 only once
+XML assigns U9.2 only once
+XML assigns J1.6 only once
+XML assigns U1.24 only once
+XML assigns U9.24 only once
+XML assigns J1.8 only once
+XML assigns U1.25 only once
+XML assigns U9.25 only once
+XML assigns J1.20 only once
+XML assigns U10.1 only once
+XML assigns U2.1 only once
+XML assigns J1.22 only once
+XML assigns U10.2 only once
+XML assigns U2.2 only once
+XML assigns J1.24 only once
+XML assigns U10.24 only once
+XML assigns U2.24 only once
+XML assigns J1.26 only once
+XML assigns U10.25 only once
+XML assigns U2.25 only once
+XML assigns J1.49 only once
+XML assigns U11.1 only once
+XML assigns U3.1 only once
+XML assigns J1.51 only once
+XML assigns U11.2 only once
+XML assigns U3.2 only once
+XML assigns J1.53 only once
+XML assigns U11.24 only once
+XML assigns U3.24 only once
+XML assigns J1.55 only once
+XML assigns U11.25 only once
+XML assigns U3.25 only once
+XML assigns J1.57 only once
+XML assigns U12.1 only once
+XML assigns U4.1 only once
+XML assigns J1.61 only once
+XML assigns U12.2 only once
+XML assigns U4.2 only once
+XML assigns J1.63 only once
+XML assigns U12.24 only once
+XML assigns U4.24 only once
+XML assigns J1.65 only once
+XML assigns U12.25 only once
+XML assigns U4.25 only once
+XML assigns J1.3 only once
+XML assigns U13.1 only once
+XML assigns U5.1 only once
+XML assigns J1.5 only once
+XML assigns U13.2 only once
+XML assigns U5.2 only once
+XML assigns J1.7 only once
+XML assigns U13.24 only once
+XML assigns U5.24 only once
+XML assigns J1.9 only once
+XML assigns U13.25 only once
+XML assigns U5.25 only once
+XML assigns J1.21 only once
+XML assigns U14.1 only once
+XML assigns U6.1 only once
+XML assigns J1.23 only once
+XML assigns U14.2 only once
+XML assigns U6.2 only once
+XML assigns J1.25 only once
+XML assigns U14.24 only once
+XML assigns U6.24 only once
+XML assigns J1.27 only once
+XML assigns U14.25 only once
+XML assigns U6.25 only once
+XML assigns J1.50 only once
+XML assigns U15.1 only once
+XML assigns U7.1 only once
+XML assigns J1.52 only once
+XML assigns U15.2 only once
+XML assigns U7.2 only once
+XML assigns J1.54 only once
+XML assigns U15.24 only once
+XML assigns U7.24 only once
+XML assigns J1.56 only once
+XML assigns U15.25 only once
+XML assigns U7.25 only once
+XML assigns J1.58 only once
+XML assigns U16.1 only once
+XML assigns U8.1 only once
+XML assigns J1.60 only once
+XML assigns U16.2 only once
+XML assigns U8.2 only once
+XML assigns J1.62 only once
+XML assigns U16.24 only once
+XML assigns U8.24 only once
+XML assigns J1.64 only once
+XML assigns U16.25 only once
+XML assigns U8.25 only once
+XML assigns C1.2 only once
+XML assigns C10.2 only once
+XML assigns C11.2 only once
+XML assigns C12.2 only once
+XML assigns C13.2 only once
+XML assigns C14.2 only once
+XML assigns C15.2 only once
+XML assigns C16.2 only once
+XML assigns C2.2 only once
+XML assigns C3.2 only once
+XML assigns C4.2 only once
+XML assigns C5.2 only once
+XML assigns C6.2 only once
+XML assigns C7.2 only once
+XML assigns C8.2 only once
+XML assigns C9.2 only once
+XML assigns CB1.2 only once
+XML assigns CB2.2 only once
+XML assigns J1.1 only once
+XML assigns J1.39 only once
+XML assigns J1.72 only once
+XML assigns PD1.2 only once
+XML assigns PD2.2 only once
+XML assigns PD3.2 only once
+XML assigns PD4.2 only once
+XML assigns U1.22 only once
+XML assigns U1.26 only once
+XML assigns U10.22 only once
+XML assigns U10.26 only once
+XML assigns U11.22 only once
+XML assigns U11.26 only once
+XML assigns U12.22 only once
+XML assigns U12.26 only once
+XML assigns U13.22 only once
+XML assigns U13.26 only once
+XML assigns U14.22 only once
+XML assigns U14.26 only once
+XML assigns U15.22 only once
+XML assigns U15.26 only once
+XML assigns U16.22 only once
+XML assigns U16.26 only once
+XML assigns U2.22 only once
+XML assigns U2.26 only once
+XML assigns U3.22 only once
+XML assigns U3.26 only once
+XML assigns U4.22 only once
+XML assigns U4.26 only once
+XML assigns U5.22 only once
+XML assigns U5.26 only once
+XML assigns U6.22 only once
+XML assigns U6.26 only once
+XML assigns U7.22 only once
+XML assigns U7.26 only once
+XML assigns U8.22 only once
+XML assigns U8.26 only once
+XML assigns U9.22 only once
+XML assigns U9.26 only once
+XML assigns J1.67 only once
+XML assigns PD1.1 only once
+XML assigns J1.68 only once
+XML assigns PD2.1 only once
+XML assigns J1.69 only once
+XML assigns PD3.1 only once
+XML assigns J1.70 only once
+XML assigns PD4.1 only once
+XML assigns J1.44 only once
+XML assigns U1.4 only once
+XML assigns U2.4 only once
+XML assigns U3.4 only once
+XML assigns U4.4 only once
+XML assigns J1.45 only once
+XML assigns R1.1 only once
+XML assigns J1.34 only once
+XML assigns U5.4 only once
+XML assigns U6.4 only once
+XML assigns U7.4 only once
+XML assigns U8.4 only once
+XML assigns J1.33 only once
+XML assigns R2.1 only once
+XML assigns R2.2 only once
+XML assigns R4.2 only once
+XML assigns U13.4 only once
+XML assigns U14.4 only once
+XML assigns U15.4 only once
+XML assigns U16.4 only once
+XML assigns R1.2 only once
+XML assigns R3.2 only once
+XML assigns U10.4 only once
+XML assigns U11.4 only once
+XML assigns U12.4 only once
+XML assigns U9.4 only once
+XML assigns J1.47 only once
+XML assigns U1.3 only once
+XML assigns U10.3 only once
+XML assigns U11.3 only once
+XML assigns U12.3 only once
+XML assigns U13.3 only once
+XML assigns U14.3 only once
+XML assigns U15.3 only once
+XML assigns U16.3 only once
+XML assigns U2.3 only once
+XML assigns U3.3 only once
+XML assigns U4.3 only once
+XML assigns U5.3 only once
+XML assigns U6.3 only once
+XML assigns U7.3 only once
+XML assigns U8.3 only once
+XML assigns U9.3 only once
+XML assigns J1.11 only once
+XML assigns J1.19 only once
+XML assigns J1.29 only once
+XML assigns J1.35 only once
+XML assigns J1.36 only once
+XML assigns J1.37 only once
+XML assigns J1.38 only once
+XML assigns J1.46 only once
+XML assigns J1.48 only once
+XML assigns J1.66 only once
+XML assigns J1.71 only once
+Exported schematic has exact electrical component references
+J1: exact pad numbering and multiplicity
+J1.1: schematic agrees with independently expected GND
+J1.2: schematic agrees with independently expected DQ0
+J1.3: schematic agrees with independently expected DQ16
+J1.4: schematic agrees with independently expected DQ1
+J1.5: schematic agrees with independently expected DQ17
+J1.6: schematic agrees with independently expected DQ2
+J1.7: schematic agrees with independently expected DQ18
+J1.8: schematic agrees with independently expected DQ3
+J1.9: schematic agrees with independently expected DQ19
+J1.10: schematic agrees with independently expected +5V
+J1.11: schematic agrees with independently expected NC
+J1.12: schematic agrees with independently expected A0
+J1.13: schematic agrees with independently expected A1
+J1.14: schematic agrees with independently expected A2
+J1.15: schematic agrees with independently expected A3
+J1.16: schematic agrees with independently expected A4
+J1.17: schematic agrees with independently expected A5
+J1.18: schematic agrees with independently expected A6
+J1.19: schematic agrees with independently expected NC
+J1.20: schematic agrees with independently expected DQ4
+J1.21: schematic agrees with independently expected DQ20
+J1.22: schematic agrees with independently expected DQ5
+J1.23: schematic agrees with independently expected DQ21
+J1.24: schematic agrees with independently expected DQ6
+J1.25: schematic agrees with independently expected DQ22
+J1.26: schematic agrees with independently expected DQ7
+J1.27: schematic agrees with independently expected DQ23
+J1.28: schematic agrees with independently expected A7
+J1.29: schematic agrees with independently expected NC
+J1.30: schematic agrees with independently expected +5V
+J1.31: schematic agrees with independently expected A8
+J1.32: schematic agrees with independently expected A9
+J1.33: schematic agrees with independently expected RAS3_N
+J1.34: schematic agrees with independently expected RAS2_N
+J1.35: schematic agrees with independently expected NC
+J1.36: schematic agrees with independently expected NC
+J1.37: schematic agrees with independently expected NC
+J1.38: schematic agrees with independently expected NC
+J1.39: schematic agrees with independently expected GND
+J1.40: schematic agrees with independently expected CAS0_N
+J1.41: schematic agrees with independently expected CAS2_N
+J1.42: schematic agrees with independently expected CAS3_N
+J1.43: schematic agrees with independently expected CAS1_N
+J1.44: schematic agrees with independently expected RAS0_N
+J1.45: schematic agrees with independently expected RAS1_N
+J1.46: schematic agrees with independently expected NC
+J1.47: schematic agrees with independently expected WE_N
+J1.48: schematic agrees with independently expected NC
+J1.49: schematic agrees with independently expected DQ8
+J1.50: schematic agrees with independently expected DQ24
+J1.51: schematic agrees with independently expected DQ9
+J1.52: schematic agrees with independently expected DQ25
+J1.53: schematic agrees with independently expected DQ10
+J1.54: schematic agrees with independently expected DQ26
+J1.55: schematic agrees with independently expected DQ11
+J1.56: schematic agrees with independently expected DQ27
+J1.57: schematic agrees with independently expected DQ12
+J1.58: schematic agrees with independently expected DQ28
+J1.59: schematic agrees with independently expected +5V
+J1.60: schematic agrees with independently expected DQ29
+J1.61: schematic agrees with independently expected DQ13
+J1.62: schematic agrees with independently expected DQ30
+J1.63: schematic agrees with independently expected DQ14
+J1.64: schematic agrees with independently expected DQ31
+J1.65: schematic agrees with independently expected DQ15
+J1.66: schematic agrees with independently expected NC
+J1.67: schematic agrees with independently expected PD1
+J1.68: schematic agrees with independently expected PD2
+J1.69: schematic agrees with independently expected PD3
+J1.70: schematic agrees with independently expected PD4
+J1.71: schematic agrees with independently expected NC
+J1.72: schematic agrees with independently expected GND
+J1.1 on ('F.Cu', 'F.Mask'): native pad net is GND
+J1.1 on ('B.Cu', 'B.Mask'): native pad net is GND
+J1.2 on ('F.Cu', 'F.Mask'): native pad net is DQ0
+J1.2 on ('B.Cu', 'B.Mask'): native pad net is DQ0
+J1.3 on ('F.Cu', 'F.Mask'): native pad net is DQ16
+J1.3 on ('B.Cu', 'B.Mask'): native pad net is DQ16
+J1.4 on ('F.Cu', 'F.Mask'): native pad net is DQ1
+J1.4 on ('B.Cu', 'B.Mask'): native pad net is DQ1
+J1.5 on ('F.Cu', 'F.Mask'): native pad net is DQ17
+J1.5 on ('B.Cu', 'B.Mask'): native pad net is DQ17
+J1.6 on ('F.Cu', 'F.Mask'): native pad net is DQ2
+J1.6 on ('B.Cu', 'B.Mask'): native pad net is DQ2
+J1.7 on ('F.Cu', 'F.Mask'): native pad net is DQ18
+J1.7 on ('B.Cu', 'B.Mask'): native pad net is DQ18
+J1.8 on ('F.Cu', 'F.Mask'): native pad net is DQ3
+J1.8 on ('B.Cu', 'B.Mask'): native pad net is DQ3
+J1.9 on ('F.Cu', 'F.Mask'): native pad net is DQ19
+J1.9 on ('B.Cu', 'B.Mask'): native pad net is DQ19
+J1.10 on ('F.Cu', 'F.Mask'): native pad net is +5V
+J1.10 on ('B.Cu', 'B.Mask'): native pad net is +5V
+J1.11 on ('F.Cu', 'F.Mask'): native pad net is NC
+J1.11 on ('B.Cu', 'B.Mask'): native pad net is NC
+J1.12 on ('F.Cu', 'F.Mask'): native pad net is A0
+J1.12 on ('B.Cu', 'B.Mask'): native pad net is A0
+J1.13 on ('F.Cu', 'F.Mask'): native pad net is A1
+J1.13 on ('B.Cu', 'B.Mask'): native pad net is A1
+J1.14 on ('F.Cu', 'F.Mask'): native pad net is A2
+J1.14 on ('B.Cu', 'B.Mask'): native pad net is A2
+J1.15 on ('F.Cu', 'F.Mask'): native pad net is A3
+J1.15 on ('B.Cu', 'B.Mask'): native pad net is A3
+J1.16 on ('F.Cu', 'F.Mask'): native pad net is A4
+J1.16 on ('B.Cu', 'B.Mask'): native pad net is A4
+J1.17 on ('F.Cu', 'F.Mask'): native pad net is A5
+J1.17 on ('B.Cu', 'B.Mask'): native pad net is A5
+J1.18 on ('F.Cu', 'F.Mask'): native pad net is A6
+J1.18 on ('B.Cu', 'B.Mask'): native pad net is A6
+J1.19 on ('F.Cu', 'F.Mask'): native pad net is NC
+J1.19 on ('B.Cu', 'B.Mask'): native pad net is NC
+J1.20 on ('F.Cu', 'F.Mask'): native pad net is DQ4
+J1.20 on ('B.Cu', 'B.Mask'): native pad net is DQ4
+J1.21 on ('F.Cu', 'F.Mask'): native pad net is DQ20
+J1.21 on ('B.Cu', 'B.Mask'): native pad net is DQ20
+J1.22 on ('F.Cu', 'F.Mask'): native pad net is DQ5
+J1.22 on ('B.Cu', 'B.Mask'): native pad net is DQ5
+J1.23 on ('F.Cu', 'F.Mask'): native pad net is DQ21
+J1.23 on ('B.Cu', 'B.Mask'): native pad net is DQ21
+J1.24 on ('F.Cu', 'F.Mask'): native pad net is DQ6
+J1.24 on ('B.Cu', 'B.Mask'): native pad net is DQ6
+J1.25 on ('F.Cu', 'F.Mask'): native pad net is DQ22
+J1.25 on ('B.Cu', 'B.Mask'): native pad net is DQ22
+J1.26 on ('F.Cu', 'F.Mask'): native pad net is DQ7
+J1.26 on ('B.Cu', 'B.Mask'): native pad net is DQ7
+J1.27 on ('F.Cu', 'F.Mask'): native pad net is DQ23
+J1.27 on ('B.Cu', 'B.Mask'): native pad net is DQ23
+J1.28 on ('F.Cu', 'F.Mask'): native pad net is A7
+J1.28 on ('B.Cu', 'B.Mask'): native pad net is A7
+J1.29 on ('F.Cu', 'F.Mask'): native pad net is NC
+J1.29 on ('B.Cu', 'B.Mask'): native pad net is NC
+J1.30 on ('F.Cu', 'F.Mask'): native pad net is +5V
+J1.30 on ('B.Cu', 'B.Mask'): native pad net is +5V
+J1.31 on ('F.Cu', 'F.Mask'): native pad net is A8
+J1.31 on ('B.Cu', 'B.Mask'): native pad net is A8
+J1.32 on ('F.Cu', 'F.Mask'): native pad net is A9
+J1.32 on ('B.Cu', 'B.Mask'): native pad net is A9
+J1.33 on ('F.Cu', 'F.Mask'): native pad net is RAS3_N
+J1.33 on ('B.Cu', 'B.Mask'): native pad net is RAS3_N
+J1.34 on ('F.Cu', 'F.Mask'): native pad net is RAS2_N
+J1.34 on ('B.Cu', 'B.Mask'): native pad net is RAS2_N
+J1.35 on ('F.Cu', 'F.Mask'): native pad net is NC
+J1.35 on ('B.Cu', 'B.Mask'): native pad net is NC
+J1.36 on ('F.Cu', 'F.Mask'): native pad net is NC
+J1.36 on ('B.Cu', 'B.Mask'): native pad net is NC
+J1.37 on ('F.Cu', 'F.Mask'): native pad net is NC
+J1.37 on ('B.Cu', 'B.Mask'): native pad net is NC
+J1.38 on ('F.Cu', 'F.Mask'): native pad net is NC
+J1.38 on ('B.Cu', 'B.Mask'): native pad net is NC
+J1.39 on ('F.Cu', 'F.Mask'): native pad net is GND
+J1.39 on ('B.Cu', 'B.Mask'): native pad net is GND
+J1.40 on ('F.Cu', 'F.Mask'): native pad net is CAS0_N
+J1.40 on ('B.Cu', 'B.Mask'): native pad net is CAS0_N
+J1.41 on ('F.Cu', 'F.Mask'): native pad net is CAS2_N
+J1.41 on ('B.Cu', 'B.Mask'): native pad net is CAS2_N
+J1.42 on ('F.Cu', 'F.Mask'): native pad net is CAS3_N
+J1.42 on ('B.Cu', 'B.Mask'): native pad net is CAS3_N
+J1.43 on ('F.Cu', 'F.Mask'): native pad net is CAS1_N
+J1.43 on ('B.Cu', 'B.Mask'): native pad net is CAS1_N
+J1.44 on ('F.Cu', 'F.Mask'): native pad net is RAS0_N
+J1.44 on ('B.Cu', 'B.Mask'): native pad net is RAS0_N
+J1.45 on ('F.Cu', 'F.Mask'): native pad net is RAS1_N
+J1.45 on ('B.Cu', 'B.Mask'): native pad net is RAS1_N
+J1.46 on ('F.Cu', 'F.Mask'): native pad net is NC
+J1.46 on ('B.Cu', 'B.Mask'): native pad net is NC
+J1.47 on ('F.Cu', 'F.Mask'): native pad net is WE_N
+J1.47 on ('B.Cu', 'B.Mask'): native pad net is WE_N
+J1.48 on ('F.Cu', 'F.Mask'): native pad net is NC
+J1.48 on ('B.Cu', 'B.Mask'): native pad net is NC
+J1.49 on ('F.Cu', 'F.Mask'): native pad net is DQ8
+J1.49 on ('B.Cu', 'B.Mask'): native pad net is DQ8
+J1.50 on ('F.Cu', 'F.Mask'): native pad net is DQ24
+J1.50 on ('B.Cu', 'B.Mask'): native pad net is DQ24
+J1.51 on ('F.Cu', 'F.Mask'): native pad net is DQ9
+J1.51 on ('B.Cu', 'B.Mask'): native pad net is DQ9
+J1.52 on ('F.Cu', 'F.Mask'): native pad net is DQ25
+J1.52 on ('B.Cu', 'B.Mask'): native pad net is DQ25
+J1.53 on ('F.Cu', 'F.Mask'): native pad net is DQ10
+J1.53 on ('B.Cu', 'B.Mask'): native pad net is DQ10
+J1.54 on ('F.Cu', 'F.Mask'): native pad net is DQ26
+J1.54 on ('B.Cu', 'B.Mask'): native pad net is DQ26
+J1.55 on ('F.Cu', 'F.Mask'): native pad net is DQ11
+J1.55 on ('B.Cu', 'B.Mask'): native pad net is DQ11
+J1.56 on ('F.Cu', 'F.Mask'): native pad net is DQ27
+J1.56 on ('B.Cu', 'B.Mask'): native pad net is DQ27
+J1.57 on ('F.Cu', 'F.Mask'): native pad net is DQ12
+J1.57 on ('B.Cu', 'B.Mask'): native pad net is DQ12
+J1.58 on ('F.Cu', 'F.Mask'): native pad net is DQ28
+J1.58 on ('B.Cu', 'B.Mask'): native pad net is DQ28
+J1.59 on ('F.Cu', 'F.Mask'): native pad net is +5V
+J1.59 on ('B.Cu', 'B.Mask'): native pad net is +5V
+J1.60 on ('F.Cu', 'F.Mask'): native pad net is DQ29
+J1.60 on ('B.Cu', 'B.Mask'): native pad net is DQ29
+J1.61 on ('F.Cu', 'F.Mask'): native pad net is DQ13
+J1.61 on ('B.Cu', 'B.Mask'): native pad net is DQ13
+J1.62 on ('F.Cu', 'F.Mask'): native pad net is DQ30
+J1.62 on ('B.Cu', 'B.Mask'): native pad net is DQ30
+J1.63 on ('F.Cu', 'F.Mask'): native pad net is DQ14
+J1.63 on ('B.Cu', 'B.Mask'): native pad net is DQ14
+J1.64 on ('F.Cu', 'F.Mask'): native pad net is DQ31
+J1.64 on ('B.Cu', 'B.Mask'): native pad net is DQ31
+J1.65 on ('F.Cu', 'F.Mask'): native pad net is DQ15
+J1.65 on ('B.Cu', 'B.Mask'): native pad net is DQ15
+J1.66 on ('F.Cu', 'F.Mask'): native pad net is NC
+J1.66 on ('B.Cu', 'B.Mask'): native pad net is NC
+J1.67 on ('F.Cu', 'F.Mask'): native pad net is PD1
+J1.67 on ('B.Cu', 'B.Mask'): native pad net is PD1
+J1.68 on ('F.Cu', 'F.Mask'): native pad net is PD2
+J1.68 on ('B.Cu', 'B.Mask'): native pad net is PD2
+J1.69 on ('F.Cu', 'F.Mask'): native pad net is PD3
+J1.69 on ('B.Cu', 'B.Mask'): native pad net is PD3
+J1.70 on ('F.Cu', 'F.Mask'): native pad net is PD4
+J1.70 on ('B.Cu', 'B.Mask'): native pad net is PD4
+J1.71 on ('F.Cu', 'F.Mask'): native pad net is NC
+J1.71 on ('B.Cu', 'B.Mask'): native pad net is NC
+J1.72 on ('F.Cu', 'F.Mask'): native pad net is GND
+J1.72 on ('B.Cu', 'B.Mask'): native pad net is GND
+U1: exact pad numbering and multiplicity
+U1.1: schematic agrees with independently expected DQ0
+U1.2: schematic agrees with independently expected DQ1
+U1.3: schematic agrees with independently expected WE_N
+U1.4: schematic agrees with independently expected RAS0_N
+U1.13: schematic agrees with independently expected +5V
+U1.22: schematic agrees with independently expected GND
+U1.23: schematic agrees with independently expected CAS0_N
+U1.24: schematic agrees with independently expected DQ2
+U1.25: schematic agrees with independently expected DQ3
+U1.26: schematic agrees with independently expected GND
+U1.5: schematic agrees with independently expected A9
+U1.9: schematic agrees with independently expected A0
+U1.10: schematic agrees with independently expected A1
+U1.11: schematic agrees with independently expected A2
+U1.12: schematic agrees with independently expected A3
+U1.14: schematic agrees with independently expected A4
+U1.15: schematic agrees with independently expected A5
+U1.16: schematic agrees with independently expected A6
+U1.17: schematic agrees with independently expected A7
+U1.18: schematic agrees with independently expected A8
+U1.1 on ('F.Cu', 'F.Mask', 'F.Paste'): native pad net is DQ0
+U1.2 on ('F.Cu', 'F.Mask', 'F.Paste'): native pad net is DQ1
+U1.3 on ('F.Cu', 'F.Mask', 'F.Paste'): native pad net is WE_N
+U1.4 on ('F.Cu', 'F.Mask', 'F.Paste'): native pad net is RAS0_N
+U1.5 on ('F.Cu', 'F.Mask', 'F.Paste'): native pad net is A9
+U1.9 on ('F.Cu', 'F.Mask', 'F.Paste'): native pad net is A0
+U1.10 on ('F.Cu', 'F.Mask', 'F.Paste'): native pad net is A1
+U1.11 on ('F.Cu', 'F.Mask', 'F.Paste'): native pad net is A2
+U1.12 on ('F.Cu', 'F.Mask', 'F.Paste'): native pad net is A3
+U1.13 on ('F.Cu', 'F.Mask', 'F.Paste'): native pad net is +5V
+U1.14 on ('F.Cu', 'F.Mask', 'F.Paste'): native pad net is A4
+U1.15 on ('F.Cu', 'F.Mask', 'F.Paste'): native pad net is A5
+U1.16 on ('F.Cu', 'F.Mask', 'F.Paste'): native pad net is A6
+U1.17 on ('F.Cu', 'F.Mask', 'F.Paste'): native pad net is A7
+U1.18 on ('F.Cu', 'F.Mask', 'F.Paste'): native pad net is A8
+U1.22 on ('F.Cu', 'F.Mask', 'F.Paste'): native pad net is GND
+U1.23 on ('F.Cu', 'F.Mask', 'F.Paste'): native pad net is CAS0_N
+U1.24 on ('F.Cu', 'F.Mask', 'F.Paste'): native pad net is DQ2
+U1.25 on ('F.Cu', 'F.Mask', 'F.Paste'): native pad net is DQ3
+U1.26 on ('F.Cu', 'F.Mask', 'F.Paste'): native pad net is GND
+C1: exact pad numbering and multiplicity
+C1.1: schematic agrees with independently expected +5V
+C1.2: schematic agrees with independently expected GND
+C1.1 on ('F.Cu', 'F.Mask', 'F.Paste'): native pad net is +5V
+C1.2 on ('F.Cu', 'F.Mask', 'F.Paste'): native pad net is GND
+U2: exact pad numbering and multiplicity
+U2.1: schematic agrees with independently expected DQ4
+U2.2: schematic agrees with independently expected DQ5
+U2.3: schematic agrees with independently expected WE_N
+U2.4: schematic agrees with independently expected RAS0_N
+U2.13: schematic agrees with independently expected +5V
+U2.22: schematic agrees with independently expected GND
+U2.23: schematic agrees with independently expected CAS0_N
+U2.24: schematic agrees with independently expected DQ6
+U2.25: schematic agrees with independently expected DQ7
+U2.26: schematic agrees with independently expected GND
+U2.5: schematic agrees with independently expected A9
+U2.9: schematic agrees with independently expected A0
+U2.10: schematic agrees with independently expected A1
+U2.11: schematic agrees with independently expected A2
+U2.12: schematic agrees with independently expected A3
+U2.14: schematic agrees with independently expected A4
+U2.15: schematic agrees with independently expected A5
+U2.16: schematic agrees with independently expected A6
+U2.17: schematic agrees with independently expected A7
+U2.18: schematic agrees with independently expected A8
+U2.1 on ('F.Cu', 'F.Mask', 'F.Paste'): native pad net is DQ4
+U2.2 on ('F.Cu', 'F.Mask', 'F.Paste'): native pad net is DQ5
+U2.3 on ('F.Cu', 'F.Mask', 'F.Paste'): native pad net is WE_N
+U2.4 on ('F.Cu', 'F.Mask', 'F.Paste'): native pad net is RAS0_N
+U2.5 on ('F.Cu', 'F.Mask', 'F.Paste'): native pad net is A9
+U2.9 on ('F.Cu', 'F.Mask', 'F.Paste'): native pad net is A0
+U2.10 on ('F.Cu', 'F.Mask', 'F.Paste'): native pad net is A1
+U2.11 on ('F.Cu', 'F.Mask', 'F.Paste'): native pad net is A2
+U2.12 on ('F.Cu', 'F.Mask', 'F.Paste'): native pad net is A3
+U2.13 on ('F.Cu', 'F.Mask', 'F.Paste'): native pad net is +5V
+U2.14 on ('F.Cu', 'F.Mask', 'F.Paste'): native pad net is A4
+U2.15 on ('F.Cu', 'F.Mask', 'F.Paste'): native pad net is A5
+U2.16 on ('F.Cu', 'F.Mask', 'F.Paste'): native pad net is A6
+U2.17 on ('F.Cu', 'F.Mask', 'F.Paste'): native pad net is A7
+U2.18 on ('F.Cu', 'F.Mask', 'F.Paste'): native pad net is A8
+U2.22 on ('F.Cu', 'F.Mask', 'F.Paste'): native pad net is GND
+U2.23 on ('F.Cu', 'F.Mask', 'F.Paste'): native pad net is CAS0_N
+U2.24 on ('F.Cu', 'F.Mask', 'F.Paste'): native pad net is DQ6
+U2.25 on ('F.Cu', 'F.Mask', 'F.Paste'): native pad net is DQ7
+U2.26 on ('F.Cu', 'F.Mask', 'F.Paste'): native pad net is GND
+C2: exact pad numbering and multiplicity
+C2.1: schematic agrees with independently expected +5V
+C2.2: schematic agrees with independently expected GND
+C2.1 on ('F.Cu', 'F.Mask', 'F.Paste'): native pad net is +5V
+C2.2 on ('F.Cu', 'F.Mask', 'F.Paste'): native pad net is GND
+U3: exact pad numbering and multiplicity
+U3.1: schematic agrees with independently expected DQ8
+U3.2: schematic agrees with independently expected DQ9
+U3.3: schematic agrees with independently expected WE_N
+U3.4: schematic agrees with independently expected RAS0_N
+U3.13: schematic agrees with independently expected +5V
+U3.22: schematic agrees with independently expected GND
+U3.23: schematic agrees with independently expected CAS1_N
+U3.24: schematic agrees with independently expected DQ10
+U3.25: schematic agrees with independently expected DQ11
+U3.26: schematic agrees with independently expected GND
+U3.5: schematic agrees with independently expected A9
+U3.9: schematic agrees with independently expected A0
+U3.10: schematic agrees with independently expected A1
+U3.11: schematic agrees with independently expected A2
+U3.12: schematic agrees with independently expected A3
+U3.14: schematic agrees with independently expected A4
+U3.15: schematic agrees with independently expected A5
+U3.16: schematic agrees with independently expected A6
+U3.17: schematic agrees with independently expected A7
+U3.18: schematic agrees with independently expected A8
+U3.1 on ('F.Cu', 'F.Mask', 'F.Paste'): native pad net is DQ8
+U3.2 on ('F.Cu', 'F.Mask', 'F.Paste'): native pad net is DQ9
+U3.3 on ('F.Cu', 'F.Mask', 'F.Paste'): native pad net is WE_N
+U3.4 on ('F.Cu', 'F.Mask', 'F.Paste'): native pad net is RAS0_N
+U3.5 on ('F.Cu', 'F.Mask', 'F.Paste'): native pad net is A9
+U3.9 on ('F.Cu', 'F.Mask', 'F.Paste'): native pad net is A0
+U3.10 on ('F.Cu', 'F.Mask', 'F.Paste'): native pad net is A1
+U3.11 on ('F.Cu', 'F.Mask', 'F.Paste'): native pad net is A2
+U3.12 on ('F.Cu', 'F.Mask', 'F.Paste'): native pad net is A3
+U3.13 on ('F.Cu', 'F.Mask', 'F.Paste'): native pad net is +5V
+U3.14 on ('F.Cu', 'F.Mask', 'F.Paste'): native pad net is A4
+U3.15 on ('F.Cu', 'F.Mask', 'F.Paste'): native pad net is A5
+U3.16 on ('F.Cu', 'F.Mask', 'F.Paste'): native pad net is A6
+U3.17 on ('F.Cu', 'F.Mask', 'F.Paste'): native pad net is A7
+U3.18 on ('F.Cu', 'F.Mask', 'F.Paste'): native pad net is A8
+U3.22 on ('F.Cu', 'F.Mask', 'F.Paste'): native pad net is GND
+U3.23 on ('F.Cu', 'F.Mask', 'F.Paste'): native pad net is CAS1_N
+U3.24 on ('F.Cu', 'F.Mask', 'F.Paste'): native pad net is DQ10
+U3.25 on ('F.Cu', 'F.Mask', 'F.Paste'): native pad net is DQ11
+U3.26 on ('F.Cu', 'F.Mask', 'F.Paste'): native pad net is GND
+C3: exact pad numbering and multiplicity
+C3.1: schematic agrees with independently expected +5V
+C3.2: schematic agrees with independently expected GND
+C3.1 on ('F.Cu', 'F.Mask', 'F.Paste'): native pad net is +5V
+C3.2 on ('F.Cu', 'F.Mask', 'F.Paste'): native pad net is GND
+U4: exact pad numbering and multiplicity
+U4.1: schematic agrees with independently expected DQ12
+U4.2: schematic agrees with independently expected DQ13
+U4.3: schematic agrees with independently expected WE_N
+U4.4: schematic agrees with independently expected RAS0_N
+U4.13: schematic agrees with independently expected +5V
+U4.22: schematic agrees with independently expected GND
+U4.23: schematic agrees with independently expected CAS1_N
+U4.24: schematic agrees with independently expected DQ14
+U4.25: schematic agrees with independently expected DQ15
+U4.26: schematic agrees with independently expected GND
+U4.5: schematic agrees with independently expected A9
+U4.9: schematic agrees with independently expected A0
+U4.10: schematic agrees with independently expected A1
+U4.11: schematic agrees with independently expected A2
+U4.12: schematic agrees with independently expected A3
+U4.14: schematic agrees with independently expected A4
+U4.15: schematic agrees with independently expected A5
+U4.16: schematic agrees with independently expected A6
+U4.17: schematic agrees with independently expected A7
+U4.18: schematic agrees with independently expected A8
+U4.1 on ('F.Cu', 'F.Mask', 'F.Paste'): native pad net is DQ12
+U4.2 on ('F.Cu', 'F.Mask', 'F.Paste'): native pad net is DQ13
+U4.3 on ('F.Cu', 'F.Mask', 'F.Paste'): native pad net is WE_N
+U4.4 on ('F.Cu', 'F.Mask', 'F.Paste'): native pad net is RAS0_N
+U4.5 on ('F.Cu', 'F.Mask', 'F.Paste'): native pad net is A9
+U4.9 on ('F.Cu', 'F.Mask', 'F.Paste'): native pad net is A0
+U4.10 on ('F.Cu', 'F.Mask', 'F.Paste'): native pad net is A1
+U4.11 on ('F.Cu', 'F.Mask', 'F.Paste'): native pad net is A2
+U4.12 on ('F.Cu', 'F.Mask', 'F.Paste'): native pad net is A3
+U4.13 on ('F.Cu', 'F.Mask', 'F.Paste'): native pad net is +5V
+U4.14 on ('F.Cu', 'F.Mask', 'F.Paste'): native pad net is A4
+U4.15 on ('F.Cu', 'F.Mask', 'F.Paste'): native pad net is A5
+U4.16 on ('F.Cu', 'F.Mask', 'F.Paste'): native pad net is A6
+U4.17 on ('F.Cu', 'F.Mask', 'F.Paste'): native pad net is A7
+U4.18 on ('F.Cu', 'F.Mask', 'F.Paste'): native pad net is A8
+U4.22 on ('F.Cu', 'F.Mask', 'F.Paste'): native pad net is GND
+U4.23 on ('F.Cu', 'F.Mask', 'F.Paste'): native pad net is CAS1_N
+U4.24 on ('F.Cu', 'F.Mask', 'F.Paste'): native pad net is DQ14
+U4.25 on ('F.Cu', 'F.Mask', 'F.Paste'): native pad net is DQ15
+U4.26 on ('F.Cu', 'F.Mask', 'F.Paste'): native pad net is GND
+C4: exact pad numbering and multiplicity
+C4.1: schematic agrees with independently expected +5V
+C4.2: schematic agrees with independently expected GND
+C4.1 on ('F.Cu', 'F.Mask', 'F.Paste'): native pad net is +5V
+C4.2 on ('F.Cu', 'F.Mask', 'F.Paste'): native pad net is GND
+U5: exact pad numbering and multiplicity
+U5.1: schematic agrees with independently expected DQ16
+U5.2: schematic agrees with independently expected DQ17
+U5.3: schematic agrees with independently expected WE_N
+U5.4: schematic agrees with independently expected RAS2_N
+U5.13: schematic agrees with independently expected +5V
+U5.22: schematic agrees with independently expected GND
+U5.23: schematic agrees with independently expected CAS2_N
+U5.24: schematic agrees with independently expected DQ18
+U5.25: schematic agrees with independently expected DQ19
+U5.26: schematic agrees with independently expected GND
+U5.5: schematic agrees with independently expected A9
+U5.9: schematic agrees with independently expected A0
+U5.10: schematic agrees with independently expected A1
+U5.11: schematic agrees with independently expected A2
+U5.12: schematic agrees with independently expected A3
+U5.14: schematic agrees with independently expected A4
+U5.15: schematic agrees with independently expected A5
+U5.16: schematic agrees with independently expected A6
+U5.17: schematic agrees with independently expected A7
+U5.18: schematic agrees with independently expected A8
+U5.1 on ('F.Cu', 'F.Mask', 'F.Paste'): native pad net is DQ16
+U5.2 on ('F.Cu', 'F.Mask', 'F.Paste'): native pad net is DQ17
+U5.3 on ('F.Cu', 'F.Mask', 'F.Paste'): native pad net is WE_N
+U5.4 on ('F.Cu', 'F.Mask', 'F.Paste'): native pad net is RAS2_N
+U5.5 on ('F.Cu', 'F.Mask', 'F.Paste'): native pad net is A9
+U5.9 on ('F.Cu', 'F.Mask', 'F.Paste'): native pad net is A0
+U5.10 on ('F.Cu', 'F.Mask', 'F.Paste'): native pad net is A1
+U5.11 on ('F.Cu', 'F.Mask', 'F.Paste'): native pad net is A2
+U5.12 on ('F.Cu', 'F.Mask', 'F.Paste'): native pad net is A3
+U5.13 on ('F.Cu', 'F.Mask', 'F.Paste'): native pad net is +5V
+U5.14 on ('F.Cu', 'F.Mask', 'F.Paste'): native pad net is A4
+U5.15 on ('F.Cu', 'F.Mask', 'F.Paste'): native pad net is A5
+U5.16 on ('F.Cu', 'F.Mask', 'F.Paste'): native pad net is A6
+U5.17 on ('F.Cu', 'F.Mask', 'F.Paste'): native pad net is A7
+U5.18 on ('F.Cu', 'F.Mask', 'F.Paste'): native pad net is A8
+U5.22 on ('F.Cu', 'F.Mask', 'F.Paste'): native pad net is GND
+U5.23 on ('F.Cu', 'F.Mask', 'F.Paste'): native pad net is CAS2_N
+U5.24 on ('F.Cu', 'F.Mask', 'F.Paste'): native pad net is DQ18
+U5.25 on ('F.Cu', 'F.Mask', 'F.Paste'): native pad net is DQ19
+U5.26 on ('F.Cu', 'F.Mask', 'F.Paste'): native pad net is GND
+C5: exact pad numbering and multiplicity
+C5.1: schematic agrees with independently expected +5V
+C5.2: schematic agrees with independently expected GND
+C5.1 on ('F.Cu', 'F.Mask', 'F.Paste'): native pad net is +5V
+C5.2 on ('F.Cu', 'F.Mask', 'F.Paste'): native pad net is GND
+U6: exact pad numbering and multiplicity
+U6.1: schematic agrees with independently expected DQ20
+U6.2: schematic agrees with independently expected DQ21
+U6.3: schematic agrees with independently expected WE_N
+U6.4: schematic agrees with independently expected RAS2_N
+U6.13: schematic agrees with independently expected +5V
+U6.22: schematic agrees with independently expected GND
+U6.23: schematic agrees with independently expected CAS2_N
+U6.24: schematic agrees with independently expected DQ22
+U6.25: schematic agrees with independently expected DQ23
+U6.26: schematic agrees with independently expected GND
+U6.5: schematic agrees with independently expected A9
+U6.9: schematic agrees with independently expected A0
+U6.10: schematic agrees with independently expected A1
+U6.11: schematic agrees with independently expected A2
+U6.12: schematic agrees with independently expected A3
+U6.14: schematic agrees with independently expected A4
+U6.15: schematic agrees with independently expected A5
+U6.16: schematic agrees with independently expected A6
+U6.17: schematic agrees with independently expected A7
+U6.18: schematic agrees with independently expected A8
+U6.1 on ('F.Cu', 'F.Mask', 'F.Paste'): native pad net is DQ20
+U6.2 on ('F.Cu', 'F.Mask', 'F.Paste'): native pad net is DQ21
+U6.3 on ('F.Cu', 'F.Mask', 'F.Paste'): native pad net is WE_N
+U6.4 on ('F.Cu', 'F.Mask', 'F.Paste'): native pad net is RAS2_N
+U6.5 on ('F.Cu', 'F.Mask', 'F.Paste'): native pad net is A9
+U6.9 on ('F.Cu', 'F.Mask', 'F.Paste'): native pad net is A0
+U6.10 on ('F.Cu', 'F.Mask', 'F.Paste'): native pad net is A1
+U6.11 on ('F.Cu', 'F.Mask', 'F.Paste'): native pad net is A2
+U6.12 on ('F.Cu', 'F.Mask', 'F.Paste'): native pad net is A3
+U6.13 on ('F.Cu', 'F.Mask', 'F.Paste'): native pad net is +5V
+U6.14 on ('F.Cu', 'F.Mask', 'F.Paste'): native pad net is A4
+U6.15 on ('F.Cu', 'F.Mask', 'F.Paste'): native pad net is A5
+U6.16 on ('F.Cu', 'F.Mask', 'F.Paste'): native pad net is A6
+U6.17 on ('F.Cu', 'F.Mask', 'F.Paste'): native pad net is A7
+U6.18 on ('F.Cu', 'F.Mask', 'F.Paste'): native pad net is A8
+U6.22 on ('F.Cu', 'F.Mask', 'F.Paste'): native pad net is GND
+U6.23 on ('F.Cu', 'F.Mask', 'F.Paste'): native pad net is CAS2_N
+U6.24 on ('F.Cu', 'F.Mask', 'F.Paste'): native pad net is DQ22
+U6.25 on ('F.Cu', 'F.Mask', 'F.Paste'): native pad net is DQ23
+U6.26 on ('F.Cu', 'F.Mask', 'F.Paste'): native pad net is GND
+C6: exact pad numbering and multiplicity
+C6.1: schematic agrees with independently expected +5V
+C6.2: schematic agrees with independently expected GND
+C6.1 on ('F.Cu', 'F.Mask', 'F.Paste'): native pad net is +5V
+C6.2 on ('F.Cu', 'F.Mask', 'F.Paste'): native pad net is GND
+U7: exact pad numbering and multiplicity
+U7.1: schematic agrees with independently expected DQ24
+U7.2: schematic agrees with independently expected DQ25
+U7.3: schematic agrees with independently expected WE_N
+U7.4: schematic agrees with independently expected RAS2_N
+U7.13: schematic agrees with independently expected +5V
+U7.22: schematic agrees with independently expected GND
+U7.23: schematic agrees with independently expected CAS3_N
+U7.24: schematic agrees with independently expected DQ26
+U7.25: schematic agrees with independently expected DQ27
+U7.26: schematic agrees with independently expected GND
+U7.5: schematic agrees with independently expected A9
+U7.9: schematic agrees with independently expected A0
+U7.10: schematic agrees with independently expected A1
+U7.11: schematic agrees with independently expected A2
+U7.12: schematic agrees with independently expected A3
+U7.14: schematic agrees with independently expected A4
+U7.15: schematic agrees with independently expected A5
+U7.16: schematic agrees with independently expected A6
+U7.17: schematic agrees with independently expected A7
+U7.18: schematic agrees with independently expected A8
+U7.1 on ('F.Cu', 'F.Mask', 'F.Paste'): native pad net is DQ24
+U7.2 on ('F.Cu', 'F.Mask', 'F.Paste'): native pad net is DQ25
+U7.3 on ('F.Cu', 'F.Mask', 'F.Paste'): native pad net is WE_N
+U7.4 on ('F.Cu', 'F.Mask', 'F.Paste'): native pad net is RAS2_N
+U7.5 on ('F.Cu', 'F.Mask', 'F.Paste'): native pad net is A9
+U7.9 on ('F.Cu', 'F.Mask', 'F.Paste'): native pad net is A0
+U7.10 on ('F.Cu', 'F.Mask', 'F.Paste'): native pad net is A1
+U7.11 on ('F.Cu', 'F.Mask', 'F.Paste'): native pad net is A2
+U7.12 on ('F.Cu', 'F.Mask', 'F.Paste'): native pad net is A3
+U7.13 on ('F.Cu', 'F.Mask', 'F.Paste'): native pad net is +5V
+U7.14 on ('F.Cu', 'F.Mask', 'F.Paste'): native pad net is A4
+U7.15 on ('F.Cu', 'F.Mask', 'F.Paste'): native pad net is A5
+U7.16 on ('F.Cu', 'F.Mask', 'F.Paste'): native pad net is A6
+U7.17 on ('F.Cu', 'F.Mask', 'F.Paste'): native pad net is A7
+U7.18 on ('F.Cu', 'F.Mask', 'F.Paste'): native pad net is A8
+U7.22 on ('F.Cu', 'F.Mask', 'F.Paste'): native pad net is GND
+U7.23 on ('F.Cu', 'F.Mask', 'F.Paste'): native pad net is CAS3_N
+U7.24 on ('F.Cu', 'F.Mask', 'F.Paste'): native pad net is DQ26
+U7.25 on ('F.Cu', 'F.Mask', 'F.Paste'): native pad net is DQ27
+U7.26 on ('F.Cu', 'F.Mask', 'F.Paste'): native pad net is GND
+C7: exact pad numbering and multiplicity
+C7.1: schematic agrees with independently expected +5V
+C7.2: schematic agrees with independently expected GND
+C7.1 on ('F.Cu', 'F.Mask', 'F.Paste'): native pad net is +5V
+C7.2 on ('F.Cu', 'F.Mask', 'F.Paste'): native pad net is GND
+U8: exact pad numbering and multiplicity
+U8.1: schematic agrees with independently expected DQ28
+U8.2: schematic agrees with independently expected DQ29
+U8.3: schematic agrees with independently expected WE_N
+U8.4: schematic agrees with independently expected RAS2_N
+U8.13: schematic agrees with independently expected +5V
+U8.22: schematic agrees with independently expected GND
+U8.23: schematic agrees with independently expected CAS3_N
+U8.24: schematic agrees with independently expected DQ30
+U8.25: schematic agrees with independently expected DQ31
+U8.26: schematic agrees with independently expected GND
+U8.5: schematic agrees with independently expected A9
+U8.9: schematic agrees with independently expected A0
+U8.10: schematic agrees with independently expected A1
+U8.11: schematic agrees with independently expected A2
+U8.12: schematic agrees with independently expected A3
+U8.14: schematic agrees with independently expected A4
+U8.15: schematic agrees with independently expected A5
+U8.16: schematic agrees with independently expected A6
+U8.17: schematic agrees with independently expected A7
+U8.18: schematic agrees with independently expected A8
+U8.1 on ('F.Cu', 'F.Mask', 'F.Paste'): native pad net is DQ28
+U8.2 on ('F.Cu', 'F.Mask', 'F.Paste'): native pad net is DQ29
+U8.3 on ('F.Cu', 'F.Mask', 'F.Paste'): native pad net is WE_N
+U8.4 on ('F.Cu', 'F.Mask', 'F.Paste'): native pad net is RAS2_N
+U8.5 on ('F.Cu', 'F.Mask', 'F.Paste'): native pad net is A9
+U8.9 on ('F.Cu', 'F.Mask', 'F.Paste'): native pad net is A0
+U8.10 on ('F.Cu', 'F.Mask', 'F.Paste'): native pad net is A1
+U8.11 on ('F.Cu', 'F.Mask', 'F.Paste'): native pad net is A2
+U8.12 on ('F.Cu', 'F.Mask', 'F.Paste'): native pad net is A3
+U8.13 on ('F.Cu', 'F.Mask', 'F.Paste'): native pad net is +5V
+U8.14 on ('F.Cu', 'F.Mask', 'F.Paste'): native pad net is A4
+U8.15 on ('F.Cu', 'F.Mask', 'F.Paste'): native pad net is A5
+U8.16 on ('F.Cu', 'F.Mask', 'F.Paste'): native pad net is A6
+U8.17 on ('F.Cu', 'F.Mask', 'F.Paste'): native pad net is A7
+U8.18 on ('F.Cu', 'F.Mask', 'F.Paste'): native pad net is A8
+U8.22 on ('F.Cu', 'F.Mask', 'F.Paste'): native pad net is GND
+U8.23 on ('F.Cu', 'F.Mask', 'F.Paste'): native pad net is CAS3_N
+U8.24 on ('F.Cu', 'F.Mask', 'F.Paste'): native pad net is DQ30
+U8.25 on ('F.Cu', 'F.Mask', 'F.Paste'): native pad net is DQ31
+U8.26 on ('F.Cu', 'F.Mask', 'F.Paste'): native pad net is GND
+C8: exact pad numbering and multiplicity
+C8.1: schematic agrees with independently expected +5V
+C8.2: schematic agrees with independently expected GND
+C8.1 on ('F.Cu', 'F.Mask', 'F.Paste'): native pad net is +5V
+C8.2 on ('F.Cu', 'F.Mask', 'F.Paste'): native pad net is GND
+U9: exact pad numbering and multiplicity
+U9.1: schematic agrees with independently expected DQ0
+U9.2: schematic agrees with independently expected DQ1
+U9.3: schematic agrees with independently expected WE_N
+U9.4: schematic agrees with independently expected REAR_LO_N
+U9.13: schematic agrees with independently expected +5V
+U9.22: schematic agrees with independently expected GND
+U9.23: schematic agrees with independently expected CAS0_N
+U9.24: schematic agrees with independently expected DQ2
+U9.25: schematic agrees with independently expected DQ3
+U9.26: schematic agrees with independently expected GND
+U9.5: schematic agrees with independently expected A9
+U9.9: schematic agrees with independently expected A0
+U9.10: schematic agrees with independently expected A1
+U9.11: schematic agrees with independently expected A2
+U9.12: schematic agrees with independently expected A3
+U9.14: schematic agrees with independently expected A4
+U9.15: schematic agrees with independently expected A5
+U9.16: schematic agrees with independently expected A6
+U9.17: schematic agrees with independently expected A7
+U9.18: schematic agrees with independently expected A8
+U9.1 on ('B.Cu', 'B.Mask', 'B.Paste'): native pad net is DQ0
+U9.2 on ('B.Cu', 'B.Mask', 'B.Paste'): native pad net is DQ1
+U9.3 on ('B.Cu', 'B.Mask', 'B.Paste'): native pad net is WE_N
+U9.4 on ('B.Cu', 'B.Mask', 'B.Paste'): native pad net is REAR_LO_N
+U9.5 on ('B.Cu', 'B.Mask', 'B.Paste'): native pad net is A9
+U9.9 on ('B.Cu', 'B.Mask', 'B.Paste'): native pad net is A0
+U9.10 on ('B.Cu', 'B.Mask', 'B.Paste'): native pad net is A1
+U9.11 on ('B.Cu', 'B.Mask', 'B.Paste'): native pad net is A2
+U9.12 on ('B.Cu', 'B.Mask', 'B.Paste'): native pad net is A3
+U9.13 on ('B.Cu', 'B.Mask', 'B.Paste'): native pad net is +5V
+U9.14 on ('B.Cu', 'B.Mask', 'B.Paste'): native pad net is A4
+U9.15 on ('B.Cu', 'B.Mask', 'B.Paste'): native pad net is A5
+U9.16 on ('B.Cu', 'B.Mask', 'B.Paste'): native pad net is A6
+U9.17 on ('B.Cu', 'B.Mask', 'B.Paste'): native pad net is A7
+U9.18 on ('B.Cu', 'B.Mask', 'B.Paste'): native pad net is A8
+U9.22 on ('B.Cu', 'B.Mask', 'B.Paste'): native pad net is GND
+U9.23 on ('B.Cu', 'B.Mask', 'B.Paste'): native pad net is CAS0_N
+U9.24 on ('B.Cu', 'B.Mask', 'B.Paste'): native pad net is DQ2
+U9.25 on ('B.Cu', 'B.Mask', 'B.Paste'): native pad net is DQ3
+U9.26 on ('B.Cu', 'B.Mask', 'B.Paste'): native pad net is GND
+C9: exact pad numbering and multiplicity
+C9.1: schematic agrees with independently expected +5V
+C9.2: schematic agrees with independently expected GND
+C9.1 on ('B.Cu', 'B.Mask', 'B.Paste'): native pad net is +5V
+C9.2 on ('B.Cu', 'B.Mask', 'B.Paste'): native pad net is GND
+U10: exact pad numbering and multiplicity
+U10.1: schematic agrees with independently expected DQ4
+U10.2: schematic agrees with independently expected DQ5
+U10.3: schematic agrees with independently expected WE_N
+U10.4: schematic agrees with independently expected REAR_LO_N
+U10.13: schematic agrees with independently expected +5V
+U10.22: schematic agrees with independently expected GND
+U10.23: schematic agrees with independently expected CAS0_N
+U10.24: schematic agrees with independently expected DQ6
+U10.25: schematic agrees with independently expected DQ7
+U10.26: schematic agrees with independently expected GND
+U10.5: schematic agrees with independently expected A9
+U10.9: schematic agrees with independently expected A0
+U10.10: schematic agrees with independently expected A1
+U10.11: schematic agrees with independently expected A2
+U10.12: schematic agrees with independently expected A3
+U10.14: schematic agrees with independently expected A4
+U10.15: schematic agrees with independently expected A5
+U10.16: schematic agrees with independently expected A6
+U10.17: schematic agrees with independently expected A7
+U10.18: schematic agrees with independently expected A8
+U10.1 on ('B.Cu', 'B.Mask', 'B.Paste'): native pad net is DQ4
+U10.2 on ('B.Cu', 'B.Mask', 'B.Paste'): native pad net is DQ5
+U10.3 on ('B.Cu', 'B.Mask', 'B.Paste'): native pad net is WE_N
+U10.4 on ('B.Cu', 'B.Mask', 'B.Paste'): native pad net is REAR_LO_N
+U10.5 on ('B.Cu', 'B.Mask', 'B.Paste'): native pad net is A9
+U10.9 on ('B.Cu', 'B.Mask', 'B.Paste'): native pad net is A0
+U10.10 on ('B.Cu', 'B.Mask', 'B.Paste'): native pad net is A1
+U10.11 on ('B.Cu', 'B.Mask', 'B.Paste'): native pad net is A2
+U10.12 on ('B.Cu', 'B.Mask', 'B.Paste'): native pad net is A3
+U10.13 on ('B.Cu', 'B.Mask', 'B.Paste'): native pad net is +5V
+U10.14 on ('B.Cu', 'B.Mask', 'B.Paste'): native pad net is A4
+U10.15 on ('B.Cu', 'B.Mask', 'B.Paste'): native pad net is A5
+U10.16 on ('B.Cu', 'B.Mask', 'B.Paste'): native pad net is A6
+U10.17 on ('B.Cu', 'B.Mask', 'B.Paste'): native pad net is A7
+U10.18 on ('B.Cu', 'B.Mask', 'B.Paste'): native pad net is A8
+U10.22 on ('B.Cu', 'B.Mask', 'B.Paste'): native pad net is GND
+U10.23 on ('B.Cu', 'B.Mask', 'B.Paste'): native pad net is CAS0_N
+U10.24 on ('B.Cu', 'B.Mask', 'B.Paste'): native pad net is DQ6
+U10.25 on ('B.Cu', 'B.Mask', 'B.Paste'): native pad net is DQ7
+U10.26 on ('B.Cu', 'B.Mask', 'B.Paste'): native pad net is GND
+C10: exact pad numbering and multiplicity
+C10.1: schematic agrees with independently expected +5V
+C10.2: schematic agrees with independently expected GND
+C10.1 on ('B.Cu', 'B.Mask', 'B.Paste'): native pad net is +5V
+C10.2 on ('B.Cu', 'B.Mask', 'B.Paste'): native pad net is GND
+U11: exact pad numbering and multiplicity
+U11.1: schematic agrees with independently expected DQ8
+U11.2: schematic agrees with independently expected DQ9
+U11.3: schematic agrees with independently expected WE_N
+U11.4: schematic agrees with independently expected REAR_LO_N
+U11.13: schematic agrees with independently expected +5V
+U11.22: schematic agrees with independently expected GND
+U11.23: schematic agrees with independently expected CAS1_N
+U11.24: schematic agrees with independently expected DQ10
+U11.25: schematic agrees with independently expected DQ11
+U11.26: schematic agrees with independently expected GND
+U11.5: schematic agrees with independently expected A9
+U11.9: schematic agrees with independently expected A0
+U11.10: schematic agrees with independently expected A1
+U11.11: schematic agrees with independently expected A2
+U11.12: schematic agrees with independently expected A3
+U11.14: schematic agrees with independently expected A4
+U11.15: schematic agrees with independently expected A5
+U11.16: schematic agrees with independently expected A6
+U11.17: schematic agrees with independently expected A7
+U11.18: schematic agrees with independently expected A8
+U11.1 on ('B.Cu', 'B.Mask', 'B.Paste'): native pad net is DQ8
+U11.2 on ('B.Cu', 'B.Mask', 'B.Paste'): native pad net is DQ9
+U11.3 on ('B.Cu', 'B.Mask', 'B.Paste'): native pad net is WE_N
+U11.4 on ('B.Cu', 'B.Mask', 'B.Paste'): native pad net is REAR_LO_N
+U11.5 on ('B.Cu', 'B.Mask', 'B.Paste'): native pad net is A9
+U11.9 on ('B.Cu', 'B.Mask', 'B.Paste'): native pad net is A0
+U11.10 on ('B.Cu', 'B.Mask', 'B.Paste'): native pad net is A1
+U11.11 on ('B.Cu', 'B.Mask', 'B.Paste'): native pad net is A2
+U11.12 on ('B.Cu', 'B.Mask', 'B.Paste'): native pad net is A3
+U11.13 on ('B.Cu', 'B.Mask', 'B.Paste'): native pad net is +5V
+U11.14 on ('B.Cu', 'B.Mask', 'B.Paste'): native pad net is A4
+U11.15 on ('B.Cu', 'B.Mask', 'B.Paste'): native pad net is A5
+U11.16 on ('B.Cu', 'B.Mask', 'B.Paste'): native pad net is A6
+U11.17 on ('B.Cu', 'B.Mask', 'B.Paste'): native pad net is A7
+U11.18 on ('B.Cu', 'B.Mask', 'B.Paste'): native pad net is A8
+U11.22 on ('B.Cu', 'B.Mask', 'B.Paste'): native pad net is GND
+U11.23 on ('B.Cu', 'B.Mask', 'B.Paste'): native pad net is CAS1_N
+U11.24 on ('B.Cu', 'B.Mask', 'B.Paste'): native pad net is DQ10
+U11.25 on ('B.Cu', 'B.Mask', 'B.Paste'): native pad net is DQ11
+U11.26 on ('B.Cu', 'B.Mask', 'B.Paste'): native pad net is GND
+C11: exact pad numbering and multiplicity
+C11.1: schematic agrees with independently expected +5V
+C11.2: schematic agrees with independently expected GND
+C11.1 on ('B.Cu', 'B.Mask', 'B.Paste'): native pad net is +5V
+C11.2 on ('B.Cu', 'B.Mask', 'B.Paste'): native pad net is GND
+U12: exact pad numbering and multiplicity
+U12.1: schematic agrees with independently expected DQ12
+U12.2: schematic agrees with independently expected DQ13
+U12.3: schematic agrees with independently expected WE_N
+U12.4: schematic agrees with independently expected REAR_LO_N
+U12.13: schematic agrees with independently expected +5V
+U12.22: schematic agrees with independently expected GND
+U12.23: schematic agrees with independently expected CAS1_N
+U12.24: schematic agrees with independently expected DQ14
+U12.25: schematic agrees with independently expected DQ15
+U12.26: schematic agrees with independently expected GND
+U12.5: schematic agrees with independently expected A9
+U12.9: schematic agrees with independently expected A0
+U12.10: schematic agrees with independently expected A1
+U12.11: schematic agrees with independently expected A2
+U12.12: schematic agrees with independently expected A3
+U12.14: schematic agrees with independently expected A4
+U12.15: schematic agrees with independently expected A5
+U12.16: schematic agrees with independently expected A6
+U12.17: schematic agrees with independently expected A7
+U12.18: schematic agrees with independently expected A8
+U12.1 on ('B.Cu', 'B.Mask', 'B.Paste'): native pad net is DQ12
+U12.2 on ('B.Cu', 'B.Mask', 'B.Paste'): native pad net is DQ13
+U12.3 on ('B.Cu', 'B.Mask', 'B.Paste'): native pad net is WE_N
+U12.4 on ('B.Cu', 'B.Mask', 'B.Paste'): native pad net is REAR_LO_N
+U12.5 on ('B.Cu', 'B.Mask', 'B.Paste'): native pad net is A9
+U12.9 on ('B.Cu', 'B.Mask', 'B.Paste'): native pad net is A0
+U12.10 on ('B.Cu', 'B.Mask', 'B.Paste'): native pad net is A1
+U12.11 on ('B.Cu', 'B.Mask', 'B.Paste'): native pad net is A2
+U12.12 on ('B.Cu', 'B.Mask', 'B.Paste'): native pad net is A3
+U12.13 on ('B.Cu', 'B.Mask', 'B.Paste'): native pad net is +5V
+U12.14 on ('B.Cu', 'B.Mask', 'B.Paste'): native pad net is A4
+U12.15 on ('B.Cu', 'B.Mask', 'B.Paste'): native pad net is A5
+U12.16 on ('B.Cu', 'B.Mask', 'B.Paste'): native pad net is A6
+U12.17 on ('B.Cu', 'B.Mask', 'B.Paste'): native pad net is A7
+U12.18 on ('B.Cu', 'B.Mask', 'B.Paste'): native pad net is A8
+U12.22 on ('B.Cu', 'B.Mask', 'B.Paste'): native pad net is GND
+U12.23 on ('B.Cu', 'B.Mask', 'B.Paste'): native pad net is CAS1_N
+U12.24 on ('B.Cu', 'B.Mask', 'B.Paste'): native pad net is DQ14
+U12.25 on ('B.Cu', 'B.Mask', 'B.Paste'): native pad net is DQ15
+U12.26 on ('B.Cu', 'B.Mask', 'B.Paste'): native pad net is GND
+C12: exact pad numbering and multiplicity
+C12.1: schematic agrees with independently expected +5V
+C12.2: schematic agrees with independently expected GND
+C12.1 on ('B.Cu', 'B.Mask', 'B.Paste'): native pad net is +5V
+C12.2 on ('B.Cu', 'B.Mask', 'B.Paste'): native pad net is GND
+U13: exact pad numbering and multiplicity
+U13.1: schematic agrees with independently expected DQ16
+U13.2: schematic agrees with independently expected DQ17
+U13.3: schematic agrees with independently expected WE_N
+U13.4: schematic agrees with independently expected REAR_HI_N
+U13.13: schematic agrees with independently expected +5V
+U13.22: schematic agrees with independently expected GND
+U13.23: schematic agrees with independently expected CAS2_N
+U13.24: schematic agrees with independently expected DQ18
+U13.25: schematic agrees with independently expected DQ19
+U13.26: schematic agrees with independently expected GND
+U13.5: schematic agrees with independently expected A9
+U13.9: schematic agrees with independently expected A0
+U13.10: schematic agrees with independently expected A1
+U13.11: schematic agrees with independently expected A2
+U13.12: schematic agrees with independently expected A3
+U13.14: schematic agrees with independently expected A4
+U13.15: schematic agrees with independently expected A5
+U13.16: schematic agrees with independently expected A6
+U13.17: schematic agrees with independently expected A7
+U13.18: schematic agrees with independently expected A8
+U13.1 on ('B.Cu', 'B.Mask', 'B.Paste'): native pad net is DQ16
+U13.2 on ('B.Cu', 'B.Mask', 'B.Paste'): native pad net is DQ17
+U13.3 on ('B.Cu', 'B.Mask', 'B.Paste'): native pad net is WE_N
+U13.4 on ('B.Cu', 'B.Mask', 'B.Paste'): native pad net is REAR_HI_N
+U13.5 on ('B.Cu', 'B.Mask', 'B.Paste'): native pad net is A9
+U13.9 on ('B.Cu', 'B.Mask', 'B.Paste'): native pad net is A0
+U13.10 on ('B.Cu', 'B.Mask', 'B.Paste'): native pad net is A1
+U13.11 on ('B.Cu', 'B.Mask', 'B.Paste'): native pad net is A2
+U13.12 on ('B.Cu', 'B.Mask', 'B.Paste'): native pad net is A3
+U13.13 on ('B.Cu', 'B.Mask', 'B.Paste'): native pad net is +5V
+U13.14 on ('B.Cu', 'B.Mask', 'B.Paste'): native pad net is A4
+U13.15 on ('B.Cu', 'B.Mask', 'B.Paste'): native pad net is A5
+U13.16 on ('B.Cu', 'B.Mask', 'B.Paste'): native pad net is A6
+U13.17 on ('B.Cu', 'B.Mask', 'B.Paste'): native pad net is A7
+U13.18 on ('B.Cu', 'B.Mask', 'B.Paste'): native pad net is A8
+U13.22 on ('B.Cu', 'B.Mask', 'B.Paste'): native pad net is GND
+U13.23 on ('B.Cu', 'B.Mask', 'B.Paste'): native pad net is CAS2_N
+U13.24 on ('B.Cu', 'B.Mask', 'B.Paste'): native pad net is DQ18
+U13.25 on ('B.Cu', 'B.Mask', 'B.Paste'): native pad net is DQ19
+U13.26 on ('B.Cu', 'B.Mask', 'B.Paste'): native pad net is GND
+C13: exact pad numbering and multiplicity
+C13.1: schematic agrees with independently expected +5V
+C13.2: schematic agrees with independently expected GND
+C13.1 on ('B.Cu', 'B.Mask', 'B.Paste'): native pad net is +5V
+C13.2 on ('B.Cu', 'B.Mask', 'B.Paste'): native pad net is GND
+U14: exact pad numbering and multiplicity
+U14.1: schematic agrees with independently expected DQ20
+U14.2: schematic agrees with independently expected DQ21
+U14.3: schematic agrees with independently expected WE_N
+U14.4: schematic agrees with independently expected REAR_HI_N
+U14.13: schematic agrees with independently expected +5V
+U14.22: schematic agrees with independently expected GND
+U14.23: schematic agrees with independently expected CAS2_N
+U14.24: schematic agrees with independently expected DQ22
+U14.25: schematic agrees with independently expected DQ23
+U14.26: schematic agrees with independently expected GND
+U14.5: schematic agrees with independently expected A9
+U14.9: schematic agrees with independently expected A0
+U14.10: schematic agrees with independently expected A1
+U14.11: schematic agrees with independently expected A2
+U14.12: schematic agrees with independently expected A3
+U14.14: schematic agrees with independently expected A4
+U14.15: schematic agrees with independently expected A5
+U14.16: schematic agrees with independently expected A6
+U14.17: schematic agrees with independently expected A7
+U14.18: schematic agrees with independently expected A8
+U14.1 on ('B.Cu', 'B.Mask', 'B.Paste'): native pad net is DQ20
+U14.2 on ('B.Cu', 'B.Mask', 'B.Paste'): native pad net is DQ21
+U14.3 on ('B.Cu', 'B.Mask', 'B.Paste'): native pad net is WE_N
+U14.4 on ('B.Cu', 'B.Mask', 'B.Paste'): native pad net is REAR_HI_N
+U14.5 on ('B.Cu', 'B.Mask', 'B.Paste'): native pad net is A9
+U14.9 on ('B.Cu', 'B.Mask', 'B.Paste'): native pad net is A0
+U14.10 on ('B.Cu', 'B.Mask', 'B.Paste'): native pad net is A1
+U14.11 on ('B.Cu', 'B.Mask', 'B.Paste'): native pad net is A2
+U14.12 on ('B.Cu', 'B.Mask', 'B.Paste'): native pad net is A3
+U14.13 on ('B.Cu', 'B.Mask', 'B.Paste'): native pad net is +5V
+U14.14 on ('B.Cu', 'B.Mask', 'B.Paste'): native pad net is A4
+U14.15 on ('B.Cu', 'B.Mask', 'B.Paste'): native pad net is A5
+U14.16 on ('B.Cu', 'B.Mask', 'B.Paste'): native pad net is A6
+U14.17 on ('B.Cu', 'B.Mask', 'B.Paste'): native pad net is A7
+U14.18 on ('B.Cu', 'B.Mask', 'B.Paste'): native pad net is A8
+U14.22 on ('B.Cu', 'B.Mask', 'B.Paste'): native pad net is GND
+U14.23 on ('B.Cu', 'B.Mask', 'B.Paste'): native pad net is CAS2_N
+U14.24 on ('B.Cu', 'B.Mask', 'B.Paste'): native pad net is DQ22
+U14.25 on ('B.Cu', 'B.Mask', 'B.Paste'): native pad net is DQ23
+U14.26 on ('B.Cu', 'B.Mask', 'B.Paste'): native pad net is GND
+C14: exact pad numbering and multiplicity
+C14.1: schematic agrees with independently expected +5V
+C14.2: schematic agrees with independently expected GND
+C14.1 on ('B.Cu', 'B.Mask', 'B.Paste'): native pad net is +5V
+C14.2 on ('B.Cu', 'B.Mask', 'B.Paste'): native pad net is GND
+U15: exact pad numbering and multiplicity
+U15.1: schematic agrees with independently expected DQ24
+U15.2: schematic agrees with independently expected DQ25
+U15.3: schematic agrees with independently expected WE_N
+U15.4: schematic agrees with independently expected REAR_HI_N
+U15.13: schematic agrees with independently expected +5V
+U15.22: schematic agrees with independently expected GND
+U15.23: schematic agrees with independently expected CAS3_N
+U15.24: schematic agrees with independently expected DQ26
+U15.25: schematic agrees with independently expected DQ27
+U15.26: schematic agrees with independently expected GND
+U15.5: schematic agrees with independently expected A9
+U15.9: schematic agrees with independently expected A0
+U15.10: schematic agrees with independently expected A1
+U15.11: schematic agrees with independently expected A2
+U15.12: schematic agrees with independently expected A3
+U15.14: schematic agrees with independently expected A4
+U15.15: schematic agrees with independently expected A5
+U15.16: schematic agrees with independently expected A6
+U15.17: schematic agrees with independently expected A7
+U15.18: schematic agrees with independently expected A8
+U15.1 on ('B.Cu', 'B.Mask', 'B.Paste'): native pad net is DQ24
+U15.2 on ('B.Cu', 'B.Mask', 'B.Paste'): native pad net is DQ25
+U15.3 on ('B.Cu', 'B.Mask', 'B.Paste'): native pad net is WE_N
+U15.4 on ('B.Cu', 'B.Mask', 'B.Paste'): native pad net is REAR_HI_N
+U15.5 on ('B.Cu', 'B.Mask', 'B.Paste'): native pad net is A9
+U15.9 on ('B.Cu', 'B.Mask', 'B.Paste'): native pad net is A0
+U15.10 on ('B.Cu', 'B.Mask', 'B.Paste'): native pad net is A1
+U15.11 on ('B.Cu', 'B.Mask', 'B.Paste'): native pad net is A2
+U15.12 on ('B.Cu', 'B.Mask', 'B.Paste'): native pad net is A3
+U15.13 on ('B.Cu', 'B.Mask', 'B.Paste'): native pad net is +5V
+U15.14 on ('B.Cu', 'B.Mask', 'B.Paste'): native pad net is A4
+U15.15 on ('B.Cu', 'B.Mask', 'B.Paste'): native pad net is A5
+U15.16 on ('B.Cu', 'B.Mask', 'B.Paste'): native pad net is A6
+U15.17 on ('B.Cu', 'B.Mask', 'B.Paste'): native pad net is A7
+U15.18 on ('B.Cu', 'B.Mask', 'B.Paste'): native pad net is A8
+U15.22 on ('B.Cu', 'B.Mask', 'B.Paste'): native pad net is GND
+U15.23 on ('B.Cu', 'B.Mask', 'B.Paste'): native pad net is CAS3_N
+U15.24 on ('B.Cu', 'B.Mask', 'B.Paste'): native pad net is DQ26
+U15.25 on ('B.Cu', 'B.Mask', 'B.Paste'): native pad net is DQ27
+U15.26 on ('B.Cu', 'B.Mask', 'B.Paste'): native pad net is GND
+C15: exact pad numbering and multiplicity
+C15.1: schematic agrees with independently expected +5V
+C15.2: schematic agrees with independently expected GND
+C15.1 on ('B.Cu', 'B.Mask', 'B.Paste'): native pad net is +5V
+C15.2 on ('B.Cu', 'B.Mask', 'B.Paste'): native pad net is GND
+U16: exact pad numbering and multiplicity
+U16.1: schematic agrees with independently expected DQ28
+U16.2: schematic agrees with independently expected DQ29
+U16.3: schematic agrees with independently expected WE_N
+U16.4: schematic agrees with independently expected REAR_HI_N
+U16.13: schematic agrees with independently expected +5V
+U16.22: schematic agrees with independently expected GND
+U16.23: schematic agrees with independently expected CAS3_N
+U16.24: schematic agrees with independently expected DQ30
+U16.25: schematic agrees with independently expected DQ31
+U16.26: schematic agrees with independently expected GND
+U16.5: schematic agrees with independently expected A9
+U16.9: schematic agrees with independently expected A0
+U16.10: schematic agrees with independently expected A1
+U16.11: schematic agrees with independently expected A2
+U16.12: schematic agrees with independently expected A3
+U16.14: schematic agrees with independently expected A4
+U16.15: schematic agrees with independently expected A5
+U16.16: schematic agrees with independently expected A6
+U16.17: schematic agrees with independently expected A7
+U16.18: schematic agrees with independently expected A8
+U16.1 on ('B.Cu', 'B.Mask', 'B.Paste'): native pad net is DQ28
+U16.2 on ('B.Cu', 'B.Mask', 'B.Paste'): native pad net is DQ29
+U16.3 on ('B.Cu', 'B.Mask', 'B.Paste'): native pad net is WE_N
+U16.4 on ('B.Cu', 'B.Mask', 'B.Paste'): native pad net is REAR_HI_N
+U16.5 on ('B.Cu', 'B.Mask', 'B.Paste'): native pad net is A9
+U16.9 on ('B.Cu', 'B.Mask', 'B.Paste'): native pad net is A0
+U16.10 on ('B.Cu', 'B.Mask', 'B.Paste'): native pad net is A1
+U16.11 on ('B.Cu', 'B.Mask', 'B.Paste'): native pad net is A2
+U16.12 on ('B.Cu', 'B.Mask', 'B.Paste'): native pad net is A3
+U16.13 on ('B.Cu', 'B.Mask', 'B.Paste'): native pad net is +5V
+U16.14 on ('B.Cu', 'B.Mask', 'B.Paste'): native pad net is A4
+U16.15 on ('B.Cu', 'B.Mask', 'B.Paste'): native pad net is A5
+U16.16 on ('B.Cu', 'B.Mask', 'B.Paste'): native pad net is A6
+U16.17 on ('B.Cu', 'B.Mask', 'B.Paste'): native pad net is A7
+U16.18 on ('B.Cu', 'B.Mask', 'B.Paste'): native pad net is A8
+U16.22 on ('B.Cu', 'B.Mask', 'B.Paste'): native pad net is GND
+U16.23 on ('B.Cu', 'B.Mask', 'B.Paste'): native pad net is CAS3_N
+U16.24 on ('B.Cu', 'B.Mask', 'B.Paste'): native pad net is DQ30
+U16.25 on ('B.Cu', 'B.Mask', 'B.Paste'): native pad net is DQ31
+U16.26 on ('B.Cu', 'B.Mask', 'B.Paste'): native pad net is GND
+C16: exact pad numbering and multiplicity
+C16.1: schematic agrees with independently expected +5V
+C16.2: schematic agrees with independently expected GND
+C16.1 on ('B.Cu', 'B.Mask', 'B.Paste'): native pad net is +5V
+C16.2 on ('B.Cu', 'B.Mask', 'B.Paste'): native pad net is GND
+CB1: exact pad numbering and multiplicity
+CB1.1: schematic agrees with independently expected +5V
+CB1.2: schematic agrees with independently expected GND
+CB1.1 on ('F.Cu', 'F.Mask', 'F.Paste'): native pad net is +5V
+CB1.2 on ('F.Cu', 'F.Mask', 'F.Paste'): native pad net is GND
+CB2: exact pad numbering and multiplicity
+CB2.1: schematic agrees with independently expected +5V
+CB2.2: schematic agrees with independently expected GND
+CB2.1 on ('B.Cu', 'B.Mask', 'B.Paste'): native pad net is +5V
+CB2.2 on ('B.Cu', 'B.Mask', 'B.Paste'): native pad net is GND
+R1: exact pad numbering and multiplicity
+R1.1: schematic agrees with independently expected RAS1_N
+R1.2: schematic agrees with independently expected REAR_LO_N
+R1.1 on ('B.Cu', 'B.Mask', 'B.Paste'): native pad net is RAS1_N
+R1.2 on ('B.Cu', 'B.Mask', 'B.Paste'): native pad net is REAR_LO_N
+R2: exact pad numbering and multiplicity
+R2.1: schematic agrees with independently expected RAS3_N
+R2.2: schematic agrees with independently expected REAR_HI_N
+R2.1 on ('B.Cu', 'B.Mask', 'B.Paste'): native pad net is RAS3_N
+R2.2 on ('B.Cu', 'B.Mask', 'B.Paste'): native pad net is REAR_HI_N
+R3: exact pad numbering and multiplicity
+R3.1: schematic agrees with independently expected +5V
+R3.2: schematic agrees with independently expected REAR_LO_N
+R3.1 on ('B.Cu', 'B.Mask', 'B.Paste'): native pad net is +5V
+R3.2 on ('B.Cu', 'B.Mask', 'B.Paste'): native pad net is REAR_LO_N
+R4: exact pad numbering and multiplicity
+R4.1: schematic agrees with independently expected +5V
+R4.2: schematic agrees with independently expected REAR_HI_N
+R4.1 on ('B.Cu', 'B.Mask', 'B.Paste'): native pad net is +5V
+R4.2 on ('B.Cu', 'B.Mask', 'B.Paste'): native pad net is REAR_HI_N
+PD1: exact pad numbering and multiplicity
+PD1.1: schematic agrees with independently expected PD1
+PD1.2: schematic agrees with independently expected GND
+PD1.1 on ('F.Cu', 'F.Mask', 'F.Paste'): native pad net is PD1
+PD1.2 on ('F.Cu', 'F.Mask', 'F.Paste'): native pad net is GND
+PD2: exact pad numbering and multiplicity
+PD2.1: schematic agrees with independently expected PD2
+PD2.2: schematic agrees with independently expected GND
+PD2.1 on ('F.Cu', 'F.Mask', 'F.Paste'): native pad net is PD2
+PD2.2 on ('F.Cu', 'F.Mask', 'F.Paste'): native pad net is GND
+PD3: exact pad numbering and multiplicity
+PD3.1: schematic agrees with independently expected PD3
+PD3.2: schematic agrees with independently expected GND
+PD3.1 on ('F.Cu', 'F.Mask', 'F.Paste'): native pad net is PD3
+PD3.2 on ('F.Cu', 'F.Mask', 'F.Paste'): native pad net is GND
+PD4: exact pad numbering and multiplicity
+PD4.1: schematic agrees with independently expected PD4
+PD4.2: schematic agrees with independently expected GND
+PD4.1 on ('F.Cu', 'F.Mask', 'F.Paste'): native pad net is PD4
+PD4.2 on ('F.Cu', 'F.Mask', 'F.Paste'): native pad net is GND
+No unexpected schematic net nodes
+All 144 connector pad geometries, layers, positions and mask/paste settings exactly preserve A6
+No solder paste aperture on any edge contact
+No track or via is assigned to an unused contact net
+No copper zone is assigned to an unused contact net
+All 13 Edge.Cuts lines/arcs/circles exactly preserve A6, including key and retaining holes
+Exactly four copper layers
+Board thickness is 1.2 mm nominal
+U1: correct front/rear face
+U1: 20 leads; absent 6–8 and 19–21
+U1.1: manufacturer physical lead position/gap/pin1 orientation
+U1.1: 2.1 × 0.7 mm land
+U1.1: correct face/copper/mask/paste
+U1.2: manufacturer physical lead position/gap/pin1 orientation
+U1.2: 2.1 × 0.7 mm land
+U1.2: correct face/copper/mask/paste
+U1.3: manufacturer physical lead position/gap/pin1 orientation
+U1.3: 2.1 × 0.7 mm land
+U1.3: correct face/copper/mask/paste
+U1.4: manufacturer physical lead position/gap/pin1 orientation
+U1.4: 2.1 × 0.7 mm land
+U1.4: correct face/copper/mask/paste
+U1.5: manufacturer physical lead position/gap/pin1 orientation
+U1.5: 2.1 × 0.7 mm land
+U1.5: correct face/copper/mask/paste
+U1.9: manufacturer physical lead position/gap/pin1 orientation
+U1.9: 2.1 × 0.7 mm land
+U1.9: correct face/copper/mask/paste
+U1.10: manufacturer physical lead position/gap/pin1 orientation
+U1.10: 2.1 × 0.7 mm land
+U1.10: correct face/copper/mask/paste
+U1.11: manufacturer physical lead position/gap/pin1 orientation
+U1.11: 2.1 × 0.7 mm land
+U1.11: correct face/copper/mask/paste
+U1.12: manufacturer physical lead position/gap/pin1 orientation
+U1.12: 2.1 × 0.7 mm land
+U1.12: correct face/copper/mask/paste
+U1.13: manufacturer physical lead position/gap/pin1 orientation
+U1.13: 2.1 × 0.7 mm land
+U1.13: correct face/copper/mask/paste
+U1.14: manufacturer physical lead position/gap/pin1 orientation
+U1.14: 2.1 × 0.7 mm land
+U1.14: correct face/copper/mask/paste
+U1.15: manufacturer physical lead position/gap/pin1 orientation
+U1.15: 2.1 × 0.7 mm land
+U1.15: correct face/copper/mask/paste
+U1.16: manufacturer physical lead position/gap/pin1 orientation
+U1.16: 2.1 × 0.7 mm land
+U1.16: correct face/copper/mask/paste
+U1.17: manufacturer physical lead position/gap/pin1 orientation
+U1.17: 2.1 × 0.7 mm land
+U1.17: correct face/copper/mask/paste
+U1.18: manufacturer physical lead position/gap/pin1 orientation
+U1.18: 2.1 × 0.7 mm land
+U1.18: correct face/copper/mask/paste
+U1.22: manufacturer physical lead position/gap/pin1 orientation
+U1.22: 2.1 × 0.7 mm land
+U1.22: correct face/copper/mask/paste
+U1.23: manufacturer physical lead position/gap/pin1 orientation
+U1.23: 2.1 × 0.7 mm land
+U1.23: correct face/copper/mask/paste
+U1.24: manufacturer physical lead position/gap/pin1 orientation
+U1.24: 2.1 × 0.7 mm land
+U1.24: correct face/copper/mask/paste
+U1.25: manufacturer physical lead position/gap/pin1 orientation
+U1.25: 2.1 × 0.7 mm land
+U1.25: correct face/copper/mask/paste
+U1.26: manufacturer physical lead position/gap/pin1 orientation
+U1.26: 2.1 × 0.7 mm land
+U1.26: correct face/copper/mask/paste
+U1: 10 × 18.1 mm closed courtyard, 0.25 mm beyond 9.5 mm land span and 17.6 mm maximum body
+U2: correct front/rear face
+U2: 20 leads; absent 6–8 and 19–21
+U2.1: manufacturer physical lead position/gap/pin1 orientation
+U2.1: 2.1 × 0.7 mm land
+U2.1: correct face/copper/mask/paste
+U2.2: manufacturer physical lead position/gap/pin1 orientation
+U2.2: 2.1 × 0.7 mm land
+U2.2: correct face/copper/mask/paste
+U2.3: manufacturer physical lead position/gap/pin1 orientation
+U2.3: 2.1 × 0.7 mm land
+U2.3: correct face/copper/mask/paste
+U2.4: manufacturer physical lead position/gap/pin1 orientation
+U2.4: 2.1 × 0.7 mm land
+U2.4: correct face/copper/mask/paste
+U2.5: manufacturer physical lead position/gap/pin1 orientation
+U2.5: 2.1 × 0.7 mm land
+U2.5: correct face/copper/mask/paste
+U2.9: manufacturer physical lead position/gap/pin1 orientation
+U2.9: 2.1 × 0.7 mm land
+U2.9: correct face/copper/mask/paste
+U2.10: manufacturer physical lead position/gap/pin1 orientation
+U2.10: 2.1 × 0.7 mm land
+U2.10: correct face/copper/mask/paste
+U2.11: manufacturer physical lead position/gap/pin1 orientation
+U2.11: 2.1 × 0.7 mm land
+U2.11: correct face/copper/mask/paste
+U2.12: manufacturer physical lead position/gap/pin1 orientation
+U2.12: 2.1 × 0.7 mm land
+U2.12: correct face/copper/mask/paste
+U2.13: manufacturer physical lead position/gap/pin1 orientation
+U2.13: 2.1 × 0.7 mm land
+U2.13: correct face/copper/mask/paste
+U2.14: manufacturer physical lead position/gap/pin1 orientation
+U2.14: 2.1 × 0.7 mm land
+U2.14: correct face/copper/mask/paste
+U2.15: manufacturer physical lead position/gap/pin1 orientation
+U2.15: 2.1 × 0.7 mm land
+U2.15: correct face/copper/mask/paste
+U2.16: manufacturer physical lead position/gap/pin1 orientation
+U2.16: 2.1 × 0.7 mm land
+U2.16: correct face/copper/mask/paste
+U2.17: manufacturer physical lead position/gap/pin1 orientation
+U2.17: 2.1 × 0.7 mm land
+U2.17: correct face/copper/mask/paste
+U2.18: manufacturer physical lead position/gap/pin1 orientation
+U2.18: 2.1 × 0.7 mm land
+U2.18: correct face/copper/mask/paste
+U2.22: manufacturer physical lead position/gap/pin1 orientation
+U2.22: 2.1 × 0.7 mm land
+U2.22: correct face/copper/mask/paste
+U2.23: manufacturer physical lead position/gap/pin1 orientation
+U2.23: 2.1 × 0.7 mm land
+U2.23: correct face/copper/mask/paste
+U2.24: manufacturer physical lead position/gap/pin1 orientation
+U2.24: 2.1 × 0.7 mm land
+U2.24: correct face/copper/mask/paste
+U2.25: manufacturer physical lead position/gap/pin1 orientation
+U2.25: 2.1 × 0.7 mm land
+U2.25: correct face/copper/mask/paste
+U2.26: manufacturer physical lead position/gap/pin1 orientation
+U2.26: 2.1 × 0.7 mm land
+U2.26: correct face/copper/mask/paste
+U2: 10 × 18.1 mm closed courtyard, 0.25 mm beyond 9.5 mm land span and 17.6 mm maximum body
+U3: correct front/rear face
+U3: 20 leads; absent 6–8 and 19–21
+U3.1: manufacturer physical lead position/gap/pin1 orientation
+U3.1: 2.1 × 0.7 mm land
+U3.1: correct face/copper/mask/paste
+U3.2: manufacturer physical lead position/gap/pin1 orientation
+U3.2: 2.1 × 0.7 mm land
+U3.2: correct face/copper/mask/paste
+U3.3: manufacturer physical lead position/gap/pin1 orientation
+U3.3: 2.1 × 0.7 mm land
+U3.3: correct face/copper/mask/paste
+U3.4: manufacturer physical lead position/gap/pin1 orientation
+U3.4: 2.1 × 0.7 mm land
+U3.4: correct face/copper/mask/paste
+U3.5: manufacturer physical lead position/gap/pin1 orientation
+U3.5: 2.1 × 0.7 mm land
+U3.5: correct face/copper/mask/paste
+U3.9: manufacturer physical lead position/gap/pin1 orientation
+U3.9: 2.1 × 0.7 mm land
+U3.9: correct face/copper/mask/paste
+U3.10: manufacturer physical lead position/gap/pin1 orientation
+U3.10: 2.1 × 0.7 mm land
+U3.10: correct face/copper/mask/paste
+U3.11: manufacturer physical lead position/gap/pin1 orientation
+U3.11: 2.1 × 0.7 mm land
+U3.11: correct face/copper/mask/paste
+U3.12: manufacturer physical lead position/gap/pin1 orientation
+U3.12: 2.1 × 0.7 mm land
+U3.12: correct face/copper/mask/paste
+U3.13: manufacturer physical lead position/gap/pin1 orientation
+U3.13: 2.1 × 0.7 mm land
+U3.13: correct face/copper/mask/paste
+U3.14: manufacturer physical lead position/gap/pin1 orientation
+U3.14: 2.1 × 0.7 mm land
+U3.14: correct face/copper/mask/paste
+U3.15: manufacturer physical lead position/gap/pin1 orientation
+U3.15: 2.1 × 0.7 mm land
+U3.15: correct face/copper/mask/paste
+U3.16: manufacturer physical lead position/gap/pin1 orientation
+U3.16: 2.1 × 0.7 mm land
+U3.16: correct face/copper/mask/paste
+U3.17: manufacturer physical lead position/gap/pin1 orientation
+U3.17: 2.1 × 0.7 mm land
+U3.17: correct face/copper/mask/paste
+U3.18: manufacturer physical lead position/gap/pin1 orientation
+U3.18: 2.1 × 0.7 mm land
+U3.18: correct face/copper/mask/paste
+U3.22: manufacturer physical lead position/gap/pin1 orientation
+U3.22: 2.1 × 0.7 mm land
+U3.22: correct face/copper/mask/paste
+U3.23: manufacturer physical lead position/gap/pin1 orientation
+U3.23: 2.1 × 0.7 mm land
+U3.23: correct face/copper/mask/paste
+U3.24: manufacturer physical lead position/gap/pin1 orientation
+U3.24: 2.1 × 0.7 mm land
+U3.24: correct face/copper/mask/paste
+U3.25: manufacturer physical lead position/gap/pin1 orientation
+U3.25: 2.1 × 0.7 mm land
+U3.25: correct face/copper/mask/paste
+U3.26: manufacturer physical lead position/gap/pin1 orientation
+U3.26: 2.1 × 0.7 mm land
+U3.26: correct face/copper/mask/paste
+U3: 10 × 18.1 mm closed courtyard, 0.25 mm beyond 9.5 mm land span and 17.6 mm maximum body
+U4: correct front/rear face
+U4: 20 leads; absent 6–8 and 19–21
+U4.1: manufacturer physical lead position/gap/pin1 orientation
+U4.1: 2.1 × 0.7 mm land
+U4.1: correct face/copper/mask/paste
+U4.2: manufacturer physical lead position/gap/pin1 orientation
+U4.2: 2.1 × 0.7 mm land
+U4.2: correct face/copper/mask/paste
+U4.3: manufacturer physical lead position/gap/pin1 orientation
+U4.3: 2.1 × 0.7 mm land
+U4.3: correct face/copper/mask/paste
+U4.4: manufacturer physical lead position/gap/pin1 orientation
+U4.4: 2.1 × 0.7 mm land
+U4.4: correct face/copper/mask/paste
+U4.5: manufacturer physical lead position/gap/pin1 orientation
+U4.5: 2.1 × 0.7 mm land
+U4.5: correct face/copper/mask/paste
+U4.9: manufacturer physical lead position/gap/pin1 orientation
+U4.9: 2.1 × 0.7 mm land
+U4.9: correct face/copper/mask/paste
+U4.10: manufacturer physical lead position/gap/pin1 orientation
+U4.10: 2.1 × 0.7 mm land
+U4.10: correct face/copper/mask/paste
+U4.11: manufacturer physical lead position/gap/pin1 orientation
+U4.11: 2.1 × 0.7 mm land
+U4.11: correct face/copper/mask/paste
+U4.12: manufacturer physical lead position/gap/pin1 orientation
+U4.12: 2.1 × 0.7 mm land
+U4.12: correct face/copper/mask/paste
+U4.13: manufacturer physical lead position/gap/pin1 orientation
+U4.13: 2.1 × 0.7 mm land
+U4.13: correct face/copper/mask/paste
+U4.14: manufacturer physical lead position/gap/pin1 orientation
+U4.14: 2.1 × 0.7 mm land
+U4.14: correct face/copper/mask/paste
+U4.15: manufacturer physical lead position/gap/pin1 orientation
+U4.15: 2.1 × 0.7 mm land
+U4.15: correct face/copper/mask/paste
+U4.16: manufacturer physical lead position/gap/pin1 orientation
+U4.16: 2.1 × 0.7 mm land
+U4.16: correct face/copper/mask/paste
+U4.17: manufacturer physical lead position/gap/pin1 orientation
+U4.17: 2.1 × 0.7 mm land
+U4.17: correct face/copper/mask/paste
+U4.18: manufacturer physical lead position/gap/pin1 orientation
+U4.18: 2.1 × 0.7 mm land
+U4.18: correct face/copper/mask/paste
+U4.22: manufacturer physical lead position/gap/pin1 orientation
+U4.22: 2.1 × 0.7 mm land
+U4.22: correct face/copper/mask/paste
+U4.23: manufacturer physical lead position/gap/pin1 orientation
+U4.23: 2.1 × 0.7 mm land
+U4.23: correct face/copper/mask/paste
+U4.24: manufacturer physical lead position/gap/pin1 orientation
+U4.24: 2.1 × 0.7 mm land
+U4.24: correct face/copper/mask/paste
+U4.25: manufacturer physical lead position/gap/pin1 orientation
+U4.25: 2.1 × 0.7 mm land
+U4.25: correct face/copper/mask/paste
+U4.26: manufacturer physical lead position/gap/pin1 orientation
+U4.26: 2.1 × 0.7 mm land
+U4.26: correct face/copper/mask/paste
+U4: 10 × 18.1 mm closed courtyard, 0.25 mm beyond 9.5 mm land span and 17.6 mm maximum body
+U5: correct front/rear face
+U5: 20 leads; absent 6–8 and 19–21
+U5.1: manufacturer physical lead position/gap/pin1 orientation
+U5.1: 2.1 × 0.7 mm land
+U5.1: correct face/copper/mask/paste
+U5.2: manufacturer physical lead position/gap/pin1 orientation
+U5.2: 2.1 × 0.7 mm land
+U5.2: correct face/copper/mask/paste
+U5.3: manufacturer physical lead position/gap/pin1 orientation
+U5.3: 2.1 × 0.7 mm land
+U5.3: correct face/copper/mask/paste
+U5.4: manufacturer physical lead position/gap/pin1 orientation
+U5.4: 2.1 × 0.7 mm land
+U5.4: correct face/copper/mask/paste
+U5.5: manufacturer physical lead position/gap/pin1 orientation
+U5.5: 2.1 × 0.7 mm land
+U5.5: correct face/copper/mask/paste
+U5.9: manufacturer physical lead position/gap/pin1 orientation
+U5.9: 2.1 × 0.7 mm land
+U5.9: correct face/copper/mask/paste
+U5.10: manufacturer physical lead position/gap/pin1 orientation
+U5.10: 2.1 × 0.7 mm land
+U5.10: correct face/copper/mask/paste
+U5.11: manufacturer physical lead position/gap/pin1 orientation
+U5.11: 2.1 × 0.7 mm land
+U5.11: correct face/copper/mask/paste
+U5.12: manufacturer physical lead position/gap/pin1 orientation
+U5.12: 2.1 × 0.7 mm land
+U5.12: correct face/copper/mask/paste
+U5.13: manufacturer physical lead position/gap/pin1 orientation
+U5.13: 2.1 × 0.7 mm land
+U5.13: correct face/copper/mask/paste
+U5.14: manufacturer physical lead position/gap/pin1 orientation
+U5.14: 2.1 × 0.7 mm land
+U5.14: correct face/copper/mask/paste
+U5.15: manufacturer physical lead position/gap/pin1 orientation
+U5.15: 2.1 × 0.7 mm land
+U5.15: correct face/copper/mask/paste
+U5.16: manufacturer physical lead position/gap/pin1 orientation
+U5.16: 2.1 × 0.7 mm land
+U5.16: correct face/copper/mask/paste
+U5.17: manufacturer physical lead position/gap/pin1 orientation
+U5.17: 2.1 × 0.7 mm land
+U5.17: correct face/copper/mask/paste
+U5.18: manufacturer physical lead position/gap/pin1 orientation
+U5.18: 2.1 × 0.7 mm land
+U5.18: correct face/copper/mask/paste
+U5.22: manufacturer physical lead position/gap/pin1 orientation
+U5.22: 2.1 × 0.7 mm land
+U5.22: correct face/copper/mask/paste
+U5.23: manufacturer physical lead position/gap/pin1 orientation
+U5.23: 2.1 × 0.7 mm land
+U5.23: correct face/copper/mask/paste
+U5.24: manufacturer physical lead position/gap/pin1 orientation
+U5.24: 2.1 × 0.7 mm land
+U5.24: correct face/copper/mask/paste
+U5.25: manufacturer physical lead position/gap/pin1 orientation
+U5.25: 2.1 × 0.7 mm land
+U5.25: correct face/copper/mask/paste
+U5.26: manufacturer physical lead position/gap/pin1 orientation
+U5.26: 2.1 × 0.7 mm land
+U5.26: correct face/copper/mask/paste
+U5: 10 × 18.1 mm closed courtyard, 0.25 mm beyond 9.5 mm land span and 17.6 mm maximum body
+U6: correct front/rear face
+U6: 20 leads; absent 6–8 and 19–21
+U6.1: manufacturer physical lead position/gap/pin1 orientation
+U6.1: 2.1 × 0.7 mm land
+U6.1: correct face/copper/mask/paste
+U6.2: manufacturer physical lead position/gap/pin1 orientation
+U6.2: 2.1 × 0.7 mm land
+U6.2: correct face/copper/mask/paste
+U6.3: manufacturer physical lead position/gap/pin1 orientation
+U6.3: 2.1 × 0.7 mm land
+U6.3: correct face/copper/mask/paste
+U6.4: manufacturer physical lead position/gap/pin1 orientation
+U6.4: 2.1 × 0.7 mm land
+U6.4: correct face/copper/mask/paste
+U6.5: manufacturer physical lead position/gap/pin1 orientation
+U6.5: 2.1 × 0.7 mm land
+U6.5: correct face/copper/mask/paste
+U6.9: manufacturer physical lead position/gap/pin1 orientation
+U6.9: 2.1 × 0.7 mm land
+U6.9: correct face/copper/mask/paste
+U6.10: manufacturer physical lead position/gap/pin1 orientation
+U6.10: 2.1 × 0.7 mm land
+U6.10: correct face/copper/mask/paste
+U6.11: manufacturer physical lead position/gap/pin1 orientation
+U6.11: 2.1 × 0.7 mm land
+U6.11: correct face/copper/mask/paste
+U6.12: manufacturer physical lead position/gap/pin1 orientation
+U6.12: 2.1 × 0.7 mm land
+U6.12: correct face/copper/mask/paste
+U6.13: manufacturer physical lead position/gap/pin1 orientation
+U6.13: 2.1 × 0.7 mm land
+U6.13: correct face/copper/mask/paste
+U6.14: manufacturer physical lead position/gap/pin1 orientation
+U6.14: 2.1 × 0.7 mm land
+U6.14: correct face/copper/mask/paste
+U6.15: manufacturer physical lead position/gap/pin1 orientation
+U6.15: 2.1 × 0.7 mm land
+U6.15: correct face/copper/mask/paste
+U6.16: manufacturer physical lead position/gap/pin1 orientation
+U6.16: 2.1 × 0.7 mm land
+U6.16: correct face/copper/mask/paste
+U6.17: manufacturer physical lead position/gap/pin1 orientation
+U6.17: 2.1 × 0.7 mm land
+U6.17: correct face/copper/mask/paste
+U6.18: manufacturer physical lead position/gap/pin1 orientation
+U6.18: 2.1 × 0.7 mm land
+U6.18: correct face/copper/mask/paste
+U6.22: manufacturer physical lead position/gap/pin1 orientation
+U6.22: 2.1 × 0.7 mm land
+U6.22: correct face/copper/mask/paste
+U6.23: manufacturer physical lead position/gap/pin1 orientation
+U6.23: 2.1 × 0.7 mm land
+U6.23: correct face/copper/mask/paste
+U6.24: manufacturer physical lead position/gap/pin1 orientation
+U6.24: 2.1 × 0.7 mm land
+U6.24: correct face/copper/mask/paste
+U6.25: manufacturer physical lead position/gap/pin1 orientation
+U6.25: 2.1 × 0.7 mm land
+U6.25: correct face/copper/mask/paste
+U6.26: manufacturer physical lead position/gap/pin1 orientation
+U6.26: 2.1 × 0.7 mm land
+U6.26: correct face/copper/mask/paste
+U6: 10 × 18.1 mm closed courtyard, 0.25 mm beyond 9.5 mm land span and 17.6 mm maximum body
+U7: correct front/rear face
+U7: 20 leads; absent 6–8 and 19–21
+U7.1: manufacturer physical lead position/gap/pin1 orientation
+U7.1: 2.1 × 0.7 mm land
+U7.1: correct face/copper/mask/paste
+U7.2: manufacturer physical lead position/gap/pin1 orientation
+U7.2: 2.1 × 0.7 mm land
+U7.2: correct face/copper/mask/paste
+U7.3: manufacturer physical lead position/gap/pin1 orientation
+U7.3: 2.1 × 0.7 mm land
+U7.3: correct face/copper/mask/paste
+U7.4: manufacturer physical lead position/gap/pin1 orientation
+U7.4: 2.1 × 0.7 mm land
+U7.4: correct face/copper/mask/paste
+U7.5: manufacturer physical lead position/gap/pin1 orientation
+U7.5: 2.1 × 0.7 mm land
+U7.5: correct face/copper/mask/paste
+U7.9: manufacturer physical lead position/gap/pin1 orientation
+U7.9: 2.1 × 0.7 mm land
+U7.9: correct face/copper/mask/paste
+U7.10: manufacturer physical lead position/gap/pin1 orientation
+U7.10: 2.1 × 0.7 mm land
+U7.10: correct face/copper/mask/paste
+U7.11: manufacturer physical lead position/gap/pin1 orientation
+U7.11: 2.1 × 0.7 mm land
+U7.11: correct face/copper/mask/paste
+U7.12: manufacturer physical lead position/gap/pin1 orientation
+U7.12: 2.1 × 0.7 mm land
+U7.12: correct face/copper/mask/paste
+U7.13: manufacturer physical lead position/gap/pin1 orientation
+U7.13: 2.1 × 0.7 mm land
+U7.13: correct face/copper/mask/paste
+U7.14: manufacturer physical lead position/gap/pin1 orientation
+U7.14: 2.1 × 0.7 mm land
+U7.14: correct face/copper/mask/paste
+U7.15: manufacturer physical lead position/gap/pin1 orientation
+U7.15: 2.1 × 0.7 mm land
+U7.15: correct face/copper/mask/paste
+U7.16: manufacturer physical lead position/gap/pin1 orientation
+U7.16: 2.1 × 0.7 mm land
+U7.16: correct face/copper/mask/paste
+U7.17: manufacturer physical lead position/gap/pin1 orientation
+U7.17: 2.1 × 0.7 mm land
+U7.17: correct face/copper/mask/paste
+U7.18: manufacturer physical lead position/gap/pin1 orientation
+U7.18: 2.1 × 0.7 mm land
+U7.18: correct face/copper/mask/paste
+U7.22: manufacturer physical lead position/gap/pin1 orientation
+U7.22: 2.1 × 0.7 mm land
+U7.22: correct face/copper/mask/paste
+U7.23: manufacturer physical lead position/gap/pin1 orientation
+U7.23: 2.1 × 0.7 mm land
+U7.23: correct face/copper/mask/paste
+U7.24: manufacturer physical lead position/gap/pin1 orientation
+U7.24: 2.1 × 0.7 mm land
+U7.24: correct face/copper/mask/paste
+U7.25: manufacturer physical lead position/gap/pin1 orientation
+U7.25: 2.1 × 0.7 mm land
+U7.25: correct face/copper/mask/paste
+U7.26: manufacturer physical lead position/gap/pin1 orientation
+U7.26: 2.1 × 0.7 mm land
+U7.26: correct face/copper/mask/paste
+U7: 10 × 18.1 mm closed courtyard, 0.25 mm beyond 9.5 mm land span and 17.6 mm maximum body
+U8: correct front/rear face
+U8: 20 leads; absent 6–8 and 19–21
+U8.1: manufacturer physical lead position/gap/pin1 orientation
+U8.1: 2.1 × 0.7 mm land
+U8.1: correct face/copper/mask/paste
+U8.2: manufacturer physical lead position/gap/pin1 orientation
+U8.2: 2.1 × 0.7 mm land
+U8.2: correct face/copper/mask/paste
+U8.3: manufacturer physical lead position/gap/pin1 orientation
+U8.3: 2.1 × 0.7 mm land
+U8.3: correct face/copper/mask/paste
+U8.4: manufacturer physical lead position/gap/pin1 orientation
+U8.4: 2.1 × 0.7 mm land
+U8.4: correct face/copper/mask/paste
+U8.5: manufacturer physical lead position/gap/pin1 orientation
+U8.5: 2.1 × 0.7 mm land
+U8.5: correct face/copper/mask/paste
+U8.9: manufacturer physical lead position/gap/pin1 orientation
+U8.9: 2.1 × 0.7 mm land
+U8.9: correct face/copper/mask/paste
+U8.10: manufacturer physical lead position/gap/pin1 orientation
+U8.10: 2.1 × 0.7 mm land
+U8.10: correct face/copper/mask/paste
+U8.11: manufacturer physical lead position/gap/pin1 orientation
+U8.11: 2.1 × 0.7 mm land
+U8.11: correct face/copper/mask/paste
+U8.12: manufacturer physical lead position/gap/pin1 orientation
+U8.12: 2.1 × 0.7 mm land
+U8.12: correct face/copper/mask/paste
+U8.13: manufacturer physical lead position/gap/pin1 orientation
+U8.13: 2.1 × 0.7 mm land
+U8.13: correct face/copper/mask/paste
+U8.14: manufacturer physical lead position/gap/pin1 orientation
+U8.14: 2.1 × 0.7 mm land
+U8.14: correct face/copper/mask/paste
+U8.15: manufacturer physical lead position/gap/pin1 orientation
+U8.15: 2.1 × 0.7 mm land
+U8.15: correct face/copper/mask/paste
+U8.16: manufacturer physical lead position/gap/pin1 orientation
+U8.16: 2.1 × 0.7 mm land
+U8.16: correct face/copper/mask/paste
+U8.17: manufacturer physical lead position/gap/pin1 orientation
+U8.17: 2.1 × 0.7 mm land
+U8.17: correct face/copper/mask/paste
+U8.18: manufacturer physical lead position/gap/pin1 orientation
+U8.18: 2.1 × 0.7 mm land
+U8.18: correct face/copper/mask/paste
+U8.22: manufacturer physical lead position/gap/pin1 orientation
+U8.22: 2.1 × 0.7 mm land
+U8.22: correct face/copper/mask/paste
+U8.23: manufacturer physical lead position/gap/pin1 orientation
+U8.23: 2.1 × 0.7 mm land
+U8.23: correct face/copper/mask/paste
+U8.24: manufacturer physical lead position/gap/pin1 orientation
+U8.24: 2.1 × 0.7 mm land
+U8.24: correct face/copper/mask/paste
+U8.25: manufacturer physical lead position/gap/pin1 orientation
+U8.25: 2.1 × 0.7 mm land
+U8.25: correct face/copper/mask/paste
+U8.26: manufacturer physical lead position/gap/pin1 orientation
+U8.26: 2.1 × 0.7 mm land
+U8.26: correct face/copper/mask/paste
+U8: 10 × 18.1 mm closed courtyard, 0.25 mm beyond 9.5 mm land span and 17.6 mm maximum body
+U9: correct front/rear face
+U9: 20 leads; absent 6–8 and 19–21
+U9.1: manufacturer physical lead position/gap/pin1 orientation
+U9.1: 2.1 × 0.7 mm land
+U9.1: correct face/copper/mask/paste
+U9.2: manufacturer physical lead position/gap/pin1 orientation
+U9.2: 2.1 × 0.7 mm land
+U9.2: correct face/copper/mask/paste
+U9.3: manufacturer physical lead position/gap/pin1 orientation
+U9.3: 2.1 × 0.7 mm land
+U9.3: correct face/copper/mask/paste
+U9.4: manufacturer physical lead position/gap/pin1 orientation
+U9.4: 2.1 × 0.7 mm land
+U9.4: correct face/copper/mask/paste
+U9.5: manufacturer physical lead position/gap/pin1 orientation
+U9.5: 2.1 × 0.7 mm land
+U9.5: correct face/copper/mask/paste
+U9.9: manufacturer physical lead position/gap/pin1 orientation
+U9.9: 2.1 × 0.7 mm land
+U9.9: correct face/copper/mask/paste
+U9.10: manufacturer physical lead position/gap/pin1 orientation
+U9.10: 2.1 × 0.7 mm land
+U9.10: correct face/copper/mask/paste
+U9.11: manufacturer physical lead position/gap/pin1 orientation
+U9.11: 2.1 × 0.7 mm land
+U9.11: correct face/copper/mask/paste
+U9.12: manufacturer physical lead position/gap/pin1 orientation
+U9.12: 2.1 × 0.7 mm land
+U9.12: correct face/copper/mask/paste
+U9.13: manufacturer physical lead position/gap/pin1 orientation
+U9.13: 2.1 × 0.7 mm land
+U9.13: correct face/copper/mask/paste
+U9.14: manufacturer physical lead position/gap/pin1 orientation
+U9.14: 2.1 × 0.7 mm land
+U9.14: correct face/copper/mask/paste
+U9.15: manufacturer physical lead position/gap/pin1 orientation
+U9.15: 2.1 × 0.7 mm land
+U9.15: correct face/copper/mask/paste
+U9.16: manufacturer physical lead position/gap/pin1 orientation
+U9.16: 2.1 × 0.7 mm land
+U9.16: correct face/copper/mask/paste
+U9.17: manufacturer physical lead position/gap/pin1 orientation
+U9.17: 2.1 × 0.7 mm land
+U9.17: correct face/copper/mask/paste
+U9.18: manufacturer physical lead position/gap/pin1 orientation
+U9.18: 2.1 × 0.7 mm land
+U9.18: correct face/copper/mask/paste
+U9.22: manufacturer physical lead position/gap/pin1 orientation
+U9.22: 2.1 × 0.7 mm land
+U9.22: correct face/copper/mask/paste
+U9.23: manufacturer physical lead position/gap/pin1 orientation
+U9.23: 2.1 × 0.7 mm land
+U9.23: correct face/copper/mask/paste
+U9.24: manufacturer physical lead position/gap/pin1 orientation
+U9.24: 2.1 × 0.7 mm land
+U9.24: correct face/copper/mask/paste
+U9.25: manufacturer physical lead position/gap/pin1 orientation
+U9.25: 2.1 × 0.7 mm land
+U9.25: correct face/copper/mask/paste
+U9.26: manufacturer physical lead position/gap/pin1 orientation
+U9.26: 2.1 × 0.7 mm land
+U9.26: correct face/copper/mask/paste
+U9: 10 × 18.1 mm closed courtyard, 0.25 mm beyond 9.5 mm land span and 17.6 mm maximum body
+U10: correct front/rear face
+U10: 20 leads; absent 6–8 and 19–21
+U10.1: manufacturer physical lead position/gap/pin1 orientation
+U10.1: 2.1 × 0.7 mm land
+U10.1: correct face/copper/mask/paste
+U10.2: manufacturer physical lead position/gap/pin1 orientation
+U10.2: 2.1 × 0.7 mm land
+U10.2: correct face/copper/mask/paste
+U10.3: manufacturer physical lead position/gap/pin1 orientation
+U10.3: 2.1 × 0.7 mm land
+U10.3: correct face/copper/mask/paste
+U10.4: manufacturer physical lead position/gap/pin1 orientation
+U10.4: 2.1 × 0.7 mm land
+U10.4: correct face/copper/mask/paste
+U10.5: manufacturer physical lead position/gap/pin1 orientation
+U10.5: 2.1 × 0.7 mm land
+U10.5: correct face/copper/mask/paste
+U10.9: manufacturer physical lead position/gap/pin1 orientation
+U10.9: 2.1 × 0.7 mm land
+U10.9: correct face/copper/mask/paste
+U10.10: manufacturer physical lead position/gap/pin1 orientation
+U10.10: 2.1 × 0.7 mm land
+U10.10: correct face/copper/mask/paste
+U10.11: manufacturer physical lead position/gap/pin1 orientation
+U10.11: 2.1 × 0.7 mm land
+U10.11: correct face/copper/mask/paste
+U10.12: manufacturer physical lead position/gap/pin1 orientation
+U10.12: 2.1 × 0.7 mm land
+U10.12: correct face/copper/mask/paste
+U10.13: manufacturer physical lead position/gap/pin1 orientation
+U10.13: 2.1 × 0.7 mm land
+U10.13: correct face/copper/mask/paste
+U10.14: manufacturer physical lead position/gap/pin1 orientation
+U10.14: 2.1 × 0.7 mm land
+U10.14: correct face/copper/mask/paste
+U10.15: manufacturer physical lead position/gap/pin1 orientation
+U10.15: 2.1 × 0.7 mm land
+U10.15: correct face/copper/mask/paste
+U10.16: manufacturer physical lead position/gap/pin1 orientation
+U10.16: 2.1 × 0.7 mm land
+U10.16: correct face/copper/mask/paste
+U10.17: manufacturer physical lead position/gap/pin1 orientation
+U10.17: 2.1 × 0.7 mm land
+U10.17: correct face/copper/mask/paste
+U10.18: manufacturer physical lead position/gap/pin1 orientation
+U10.18: 2.1 × 0.7 mm land
+U10.18: correct face/copper/mask/paste
+U10.22: manufacturer physical lead position/gap/pin1 orientation
+U10.22: 2.1 × 0.7 mm land
+U10.22: correct face/copper/mask/paste
+U10.23: manufacturer physical lead position/gap/pin1 orientation
+U10.23: 2.1 × 0.7 mm land
+U10.23: correct face/copper/mask/paste
+U10.24: manufacturer physical lead position/gap/pin1 orientation
+U10.24: 2.1 × 0.7 mm land
+U10.24: correct face/copper/mask/paste
+U10.25: manufacturer physical lead position/gap/pin1 orientation
+U10.25: 2.1 × 0.7 mm land
+U10.25: correct face/copper/mask/paste
+U10.26: manufacturer physical lead position/gap/pin1 orientation
+U10.26: 2.1 × 0.7 mm land
+U10.26: correct face/copper/mask/paste
+U10: 10 × 18.1 mm closed courtyard, 0.25 mm beyond 9.5 mm land span and 17.6 mm maximum body
+U11: correct front/rear face
+U11: 20 leads; absent 6–8 and 19–21
+U11.1: manufacturer physical lead position/gap/pin1 orientation
+U11.1: 2.1 × 0.7 mm land
+U11.1: correct face/copper/mask/paste
+U11.2: manufacturer physical lead position/gap/pin1 orientation
+U11.2: 2.1 × 0.7 mm land
+U11.2: correct face/copper/mask/paste
+U11.3: manufacturer physical lead position/gap/pin1 orientation
+U11.3: 2.1 × 0.7 mm land
+U11.3: correct face/copper/mask/paste
+U11.4: manufacturer physical lead position/gap/pin1 orientation
+U11.4: 2.1 × 0.7 mm land
+U11.4: correct face/copper/mask/paste
+U11.5: manufacturer physical lead position/gap/pin1 orientation
+U11.5: 2.1 × 0.7 mm land
+U11.5: correct face/copper/mask/paste
+U11.9: manufacturer physical lead position/gap/pin1 orientation
+U11.9: 2.1 × 0.7 mm land
+U11.9: correct face/copper/mask/paste
+U11.10: manufacturer physical lead position/gap/pin1 orientation
+U11.10: 2.1 × 0.7 mm land
+U11.10: correct face/copper/mask/paste
+U11.11: manufacturer physical lead position/gap/pin1 orientation
+U11.11: 2.1 × 0.7 mm land
+U11.11: correct face/copper/mask/paste
+U11.12: manufacturer physical lead position/gap/pin1 orientation
+U11.12: 2.1 × 0.7 mm land
+U11.12: correct face/copper/mask/paste
+U11.13: manufacturer physical lead position/gap/pin1 orientation
+U11.13: 2.1 × 0.7 mm land
+U11.13: correct face/copper/mask/paste
+U11.14: manufacturer physical lead position/gap/pin1 orientation
+U11.14: 2.1 × 0.7 mm land
+U11.14: correct face/copper/mask/paste
+U11.15: manufacturer physical lead position/gap/pin1 orientation
+U11.15: 2.1 × 0.7 mm land
+U11.15: correct face/copper/mask/paste
+U11.16: manufacturer physical lead position/gap/pin1 orientation
+U11.16: 2.1 × 0.7 mm land
+U11.16: correct face/copper/mask/paste
+U11.17: manufacturer physical lead position/gap/pin1 orientation
+U11.17: 2.1 × 0.7 mm land
+U11.17: correct face/copper/mask/paste
+U11.18: manufacturer physical lead position/gap/pin1 orientation
+U11.18: 2.1 × 0.7 mm land
+U11.18: correct face/copper/mask/paste
+U11.22: manufacturer physical lead position/gap/pin1 orientation
+U11.22: 2.1 × 0.7 mm land
+U11.22: correct face/copper/mask/paste
+U11.23: manufacturer physical lead position/gap/pin1 orientation
+U11.23: 2.1 × 0.7 mm land
+U11.23: correct face/copper/mask/paste
+U11.24: manufacturer physical lead position/gap/pin1 orientation
+U11.24: 2.1 × 0.7 mm land
+U11.24: correct face/copper/mask/paste
+U11.25: manufacturer physical lead position/gap/pin1 orientation
+U11.25: 2.1 × 0.7 mm land
+U11.25: correct face/copper/mask/paste
+U11.26: manufacturer physical lead position/gap/pin1 orientation
+U11.26: 2.1 × 0.7 mm land
+U11.26: correct face/copper/mask/paste
+U11: 10 × 18.1 mm closed courtyard, 0.25 mm beyond 9.5 mm land span and 17.6 mm maximum body
+U12: correct front/rear face
+U12: 20 leads; absent 6–8 and 19–21
+U12.1: manufacturer physical lead position/gap/pin1 orientation
+U12.1: 2.1 × 0.7 mm land
+U12.1: correct face/copper/mask/paste
+U12.2: manufacturer physical lead position/gap/pin1 orientation
+U12.2: 2.1 × 0.7 mm land
+U12.2: correct face/copper/mask/paste
+U12.3: manufacturer physical lead position/gap/pin1 orientation
+U12.3: 2.1 × 0.7 mm land
+U12.3: correct face/copper/mask/paste
+U12.4: manufacturer physical lead position/gap/pin1 orientation
+U12.4: 2.1 × 0.7 mm land
+U12.4: correct face/copper/mask/paste
+U12.5: manufacturer physical lead position/gap/pin1 orientation
+U12.5: 2.1 × 0.7 mm land
+U12.5: correct face/copper/mask/paste
+U12.9: manufacturer physical lead position/gap/pin1 orientation
+U12.9: 2.1 × 0.7 mm land
+U12.9: correct face/copper/mask/paste
+U12.10: manufacturer physical lead position/gap/pin1 orientation
+U12.10: 2.1 × 0.7 mm land
+U12.10: correct face/copper/mask/paste
+U12.11: manufacturer physical lead position/gap/pin1 orientation
+U12.11: 2.1 × 0.7 mm land
+U12.11: correct face/copper/mask/paste
+U12.12: manufacturer physical lead position/gap/pin1 orientation
+U12.12: 2.1 × 0.7 mm land
+U12.12: correct face/copper/mask/paste
+U12.13: manufacturer physical lead position/gap/pin1 orientation
+U12.13: 2.1 × 0.7 mm land
+U12.13: correct face/copper/mask/paste
+U12.14: manufacturer physical lead position/gap/pin1 orientation
+U12.14: 2.1 × 0.7 mm land
+U12.14: correct face/copper/mask/paste
+U12.15: manufacturer physical lead position/gap/pin1 orientation
+U12.15: 2.1 × 0.7 mm land
+U12.15: correct face/copper/mask/paste
+U12.16: manufacturer physical lead position/gap/pin1 orientation
+U12.16: 2.1 × 0.7 mm land
+U12.16: correct face/copper/mask/paste
+U12.17: manufacturer physical lead position/gap/pin1 orientation
+U12.17: 2.1 × 0.7 mm land
+U12.17: correct face/copper/mask/paste
+U12.18: manufacturer physical lead position/gap/pin1 orientation
+U12.18: 2.1 × 0.7 mm land
+U12.18: correct face/copper/mask/paste
+U12.22: manufacturer physical lead position/gap/pin1 orientation
+U12.22: 2.1 × 0.7 mm land
+U12.22: correct face/copper/mask/paste
+U12.23: manufacturer physical lead position/gap/pin1 orientation
+U12.23: 2.1 × 0.7 mm land
+U12.23: correct face/copper/mask/paste
+U12.24: manufacturer physical lead position/gap/pin1 orientation
+U12.24: 2.1 × 0.7 mm land
+U12.24: correct face/copper/mask/paste
+U12.25: manufacturer physical lead position/gap/pin1 orientation
+U12.25: 2.1 × 0.7 mm land
+U12.25: correct face/copper/mask/paste
+U12.26: manufacturer physical lead position/gap/pin1 orientation
+U12.26: 2.1 × 0.7 mm land
+U12.26: correct face/copper/mask/paste
+U12: 10 × 18.1 mm closed courtyard, 0.25 mm beyond 9.5 mm land span and 17.6 mm maximum body
+U13: correct front/rear face
+U13: 20 leads; absent 6–8 and 19–21
+U13.1: manufacturer physical lead position/gap/pin1 orientation
+U13.1: 2.1 × 0.7 mm land
+U13.1: correct face/copper/mask/paste
+U13.2: manufacturer physical lead position/gap/pin1 orientation
+U13.2: 2.1 × 0.7 mm land
+U13.2: correct face/copper/mask/paste
+U13.3: manufacturer physical lead position/gap/pin1 orientation
+U13.3: 2.1 × 0.7 mm land
+U13.3: correct face/copper/mask/paste
+U13.4: manufacturer physical lead position/gap/pin1 orientation
+U13.4: 2.1 × 0.7 mm land
+U13.4: correct face/copper/mask/paste
+U13.5: manufacturer physical lead position/gap/pin1 orientation
+U13.5: 2.1 × 0.7 mm land
+U13.5: correct face/copper/mask/paste
+U13.9: manufacturer physical lead position/gap/pin1 orientation
+U13.9: 2.1 × 0.7 mm land
+U13.9: correct face/copper/mask/paste
+U13.10: manufacturer physical lead position/gap/pin1 orientation
+U13.10: 2.1 × 0.7 mm land
+U13.10: correct face/copper/mask/paste
+U13.11: manufacturer physical lead position/gap/pin1 orientation
+U13.11: 2.1 × 0.7 mm land
+U13.11: correct face/copper/mask/paste
+U13.12: manufacturer physical lead position/gap/pin1 orientation
+U13.12: 2.1 × 0.7 mm land
+U13.12: correct face/copper/mask/paste
+U13.13: manufacturer physical lead position/gap/pin1 orientation
+U13.13: 2.1 × 0.7 mm land
+U13.13: correct face/copper/mask/paste
+U13.14: manufacturer physical lead position/gap/pin1 orientation
+U13.14: 2.1 × 0.7 mm land
+U13.14: correct face/copper/mask/paste
+U13.15: manufacturer physical lead position/gap/pin1 orientation
+U13.15: 2.1 × 0.7 mm land
+U13.15: correct face/copper/mask/paste
+U13.16: manufacturer physical lead position/gap/pin1 orientation
+U13.16: 2.1 × 0.7 mm land
+U13.16: correct face/copper/mask/paste
+U13.17: manufacturer physical lead position/gap/pin1 orientation
+U13.17: 2.1 × 0.7 mm land
+U13.17: correct face/copper/mask/paste
+U13.18: manufacturer physical lead position/gap/pin1 orientation
+U13.18: 2.1 × 0.7 mm land
+U13.18: correct face/copper/mask/paste
+U13.22: manufacturer physical lead position/gap/pin1 orientation
+U13.22: 2.1 × 0.7 mm land
+U13.22: correct face/copper/mask/paste
+U13.23: manufacturer physical lead position/gap/pin1 orientation
+U13.23: 2.1 × 0.7 mm land
+U13.23: correct face/copper/mask/paste
+U13.24: manufacturer physical lead position/gap/pin1 orientation
+U13.24: 2.1 × 0.7 mm land
+U13.24: correct face/copper/mask/paste
+U13.25: manufacturer physical lead position/gap/pin1 orientation
+U13.25: 2.1 × 0.7 mm land
+U13.25: correct face/copper/mask/paste
+U13.26: manufacturer physical lead position/gap/pin1 orientation
+U13.26: 2.1 × 0.7 mm land
+U13.26: correct face/copper/mask/paste
+U13: 10 × 18.1 mm closed courtyard, 0.25 mm beyond 9.5 mm land span and 17.6 mm maximum body
+U14: correct front/rear face
+U14: 20 leads; absent 6–8 and 19–21
+U14.1: manufacturer physical lead position/gap/pin1 orientation
+U14.1: 2.1 × 0.7 mm land
+U14.1: correct face/copper/mask/paste
+U14.2: manufacturer physical lead position/gap/pin1 orientation
+U14.2: 2.1 × 0.7 mm land
+U14.2: correct face/copper/mask/paste
+U14.3: manufacturer physical lead position/gap/pin1 orientation
+U14.3: 2.1 × 0.7 mm land
+U14.3: correct face/copper/mask/paste
+U14.4: manufacturer physical lead position/gap/pin1 orientation
+U14.4: 2.1 × 0.7 mm land
+U14.4: correct face/copper/mask/paste
+U14.5: manufacturer physical lead position/gap/pin1 orientation
+U14.5: 2.1 × 0.7 mm land
+U14.5: correct face/copper/mask/paste
+U14.9: manufacturer physical lead position/gap/pin1 orientation
+U14.9: 2.1 × 0.7 mm land
+U14.9: correct face/copper/mask/paste
+U14.10: manufacturer physical lead position/gap/pin1 orientation
+U14.10: 2.1 × 0.7 mm land
+U14.10: correct face/copper/mask/paste
+U14.11: manufacturer physical lead position/gap/pin1 orientation
+U14.11: 2.1 × 0.7 mm land
+U14.11: correct face/copper/mask/paste
+U14.12: manufacturer physical lead position/gap/pin1 orientation
+U14.12: 2.1 × 0.7 mm land
+U14.12: correct face/copper/mask/paste
+U14.13: manufacturer physical lead position/gap/pin1 orientation
+U14.13: 2.1 × 0.7 mm land
+U14.13: correct face/copper/mask/paste
+U14.14: manufacturer physical lead position/gap/pin1 orientation
+U14.14: 2.1 × 0.7 mm land
+U14.14: correct face/copper/mask/paste
+U14.15: manufacturer physical lead position/gap/pin1 orientation
+U14.15: 2.1 × 0.7 mm land
+U14.15: correct face/copper/mask/paste
+U14.16: manufacturer physical lead position/gap/pin1 orientation
+U14.16: 2.1 × 0.7 mm land
+U14.16: correct face/copper/mask/paste
+U14.17: manufacturer physical lead position/gap/pin1 orientation
+U14.17: 2.1 × 0.7 mm land
+U14.17: correct face/copper/mask/paste
+U14.18: manufacturer physical lead position/gap/pin1 orientation
+U14.18: 2.1 × 0.7 mm land
+U14.18: correct face/copper/mask/paste
+U14.22: manufacturer physical lead position/gap/pin1 orientation
+U14.22: 2.1 × 0.7 mm land
+U14.22: correct face/copper/mask/paste
+U14.23: manufacturer physical lead position/gap/pin1 orientation
+U14.23: 2.1 × 0.7 mm land
+U14.23: correct face/copper/mask/paste
+U14.24: manufacturer physical lead position/gap/pin1 orientation
+U14.24: 2.1 × 0.7 mm land
+U14.24: correct face/copper/mask/paste
+U14.25: manufacturer physical lead position/gap/pin1 orientation
+U14.25: 2.1 × 0.7 mm land
+U14.25: correct face/copper/mask/paste
+U14.26: manufacturer physical lead position/gap/pin1 orientation
+U14.26: 2.1 × 0.7 mm land
+U14.26: correct face/copper/mask/paste
+U14: 10 × 18.1 mm closed courtyard, 0.25 mm beyond 9.5 mm land span and 17.6 mm maximum body
+U15: correct front/rear face
+U15: 20 leads; absent 6–8 and 19–21
+U15.1: manufacturer physical lead position/gap/pin1 orientation
+U15.1: 2.1 × 0.7 mm land
+U15.1: correct face/copper/mask/paste
+U15.2: manufacturer physical lead position/gap/pin1 orientation
+U15.2: 2.1 × 0.7 mm land
+U15.2: correct face/copper/mask/paste
+U15.3: manufacturer physical lead position/gap/pin1 orientation
+U15.3: 2.1 × 0.7 mm land
+U15.3: correct face/copper/mask/paste
+U15.4: manufacturer physical lead position/gap/pin1 orientation
+U15.4: 2.1 × 0.7 mm land
+U15.4: correct face/copper/mask/paste
+U15.5: manufacturer physical lead position/gap/pin1 orientation
+U15.5: 2.1 × 0.7 mm land
+U15.5: correct face/copper/mask/paste
+U15.9: manufacturer physical lead position/gap/pin1 orientation
+U15.9: 2.1 × 0.7 mm land
+U15.9: correct face/copper/mask/paste
+U15.10: manufacturer physical lead position/gap/pin1 orientation
+U15.10: 2.1 × 0.7 mm land
+U15.10: correct face/copper/mask/paste
+U15.11: manufacturer physical lead position/gap/pin1 orientation
+U15.11: 2.1 × 0.7 mm land
+U15.11: correct face/copper/mask/paste
+U15.12: manufacturer physical lead position/gap/pin1 orientation
+U15.12: 2.1 × 0.7 mm land
+U15.12: correct face/copper/mask/paste
+U15.13: manufacturer physical lead position/gap/pin1 orientation
+U15.13: 2.1 × 0.7 mm land
+U15.13: correct face/copper/mask/paste
+U15.14: manufacturer physical lead position/gap/pin1 orientation
+U15.14: 2.1 × 0.7 mm land
+U15.14: correct face/copper/mask/paste
+U15.15: manufacturer physical lead position/gap/pin1 orientation
+U15.15: 2.1 × 0.7 mm land
+U15.15: correct face/copper/mask/paste
+U15.16: manufacturer physical lead position/gap/pin1 orientation
+U15.16: 2.1 × 0.7 mm land
+U15.16: correct face/copper/mask/paste
+U15.17: manufacturer physical lead position/gap/pin1 orientation
+U15.17: 2.1 × 0.7 mm land
+U15.17: correct face/copper/mask/paste
+U15.18: manufacturer physical lead position/gap/pin1 orientation
+U15.18: 2.1 × 0.7 mm land
+U15.18: correct face/copper/mask/paste
+U15.22: manufacturer physical lead position/gap/pin1 orientation
+U15.22: 2.1 × 0.7 mm land
+U15.22: correct face/copper/mask/paste
+U15.23: manufacturer physical lead position/gap/pin1 orientation
+U15.23: 2.1 × 0.7 mm land
+U15.23: correct face/copper/mask/paste
+U15.24: manufacturer physical lead position/gap/pin1 orientation
+U15.24: 2.1 × 0.7 mm land
+U15.24: correct face/copper/mask/paste
+U15.25: manufacturer physical lead position/gap/pin1 orientation
+U15.25: 2.1 × 0.7 mm land
+U15.25: correct face/copper/mask/paste
+U15.26: manufacturer physical lead position/gap/pin1 orientation
+U15.26: 2.1 × 0.7 mm land
+U15.26: correct face/copper/mask/paste
+U15: 10 × 18.1 mm closed courtyard, 0.25 mm beyond 9.5 mm land span and 17.6 mm maximum body
+U16: correct front/rear face
+U16: 20 leads; absent 6–8 and 19–21
+U16.1: manufacturer physical lead position/gap/pin1 orientation
+U16.1: 2.1 × 0.7 mm land
+U16.1: correct face/copper/mask/paste
+U16.2: manufacturer physical lead position/gap/pin1 orientation
+U16.2: 2.1 × 0.7 mm land
+U16.2: correct face/copper/mask/paste
+U16.3: manufacturer physical lead position/gap/pin1 orientation
+U16.3: 2.1 × 0.7 mm land
+U16.3: correct face/copper/mask/paste
+U16.4: manufacturer physical lead position/gap/pin1 orientation
+U16.4: 2.1 × 0.7 mm land
+U16.4: correct face/copper/mask/paste
+U16.5: manufacturer physical lead position/gap/pin1 orientation
+U16.5: 2.1 × 0.7 mm land
+U16.5: correct face/copper/mask/paste
+U16.9: manufacturer physical lead position/gap/pin1 orientation
+U16.9: 2.1 × 0.7 mm land
+U16.9: correct face/copper/mask/paste
+U16.10: manufacturer physical lead position/gap/pin1 orientation
+U16.10: 2.1 × 0.7 mm land
+U16.10: correct face/copper/mask/paste
+U16.11: manufacturer physical lead position/gap/pin1 orientation
+U16.11: 2.1 × 0.7 mm land
+U16.11: correct face/copper/mask/paste
+U16.12: manufacturer physical lead position/gap/pin1 orientation
+U16.12: 2.1 × 0.7 mm land
+U16.12: correct face/copper/mask/paste
+U16.13: manufacturer physical lead position/gap/pin1 orientation
+U16.13: 2.1 × 0.7 mm land
+U16.13: correct face/copper/mask/paste
+U16.14: manufacturer physical lead position/gap/pin1 orientation
+U16.14: 2.1 × 0.7 mm land
+U16.14: correct face/copper/mask/paste
+U16.15: manufacturer physical lead position/gap/pin1 orientation
+U16.15: 2.1 × 0.7 mm land
+U16.15: correct face/copper/mask/paste
+U16.16: manufacturer physical lead position/gap/pin1 orientation
+U16.16: 2.1 × 0.7 mm land
+U16.16: correct face/copper/mask/paste
+U16.17: manufacturer physical lead position/gap/pin1 orientation
+U16.17: 2.1 × 0.7 mm land
+U16.17: correct face/copper/mask/paste
+U16.18: manufacturer physical lead position/gap/pin1 orientation
+U16.18: 2.1 × 0.7 mm land
+U16.18: correct face/copper/mask/paste
+U16.22: manufacturer physical lead position/gap/pin1 orientation
+U16.22: 2.1 × 0.7 mm land
+U16.22: correct face/copper/mask/paste
+U16.23: manufacturer physical lead position/gap/pin1 orientation
+U16.23: 2.1 × 0.7 mm land
+U16.23: correct face/copper/mask/paste
+U16.24: manufacturer physical lead position/gap/pin1 orientation
+U16.24: 2.1 × 0.7 mm land
+U16.24: correct face/copper/mask/paste
+U16.25: manufacturer physical lead position/gap/pin1 orientation
+U16.25: 2.1 × 0.7 mm land
+U16.25: correct face/copper/mask/paste
+U16.26: manufacturer physical lead position/gap/pin1 orientation
+U16.26: 2.1 × 0.7 mm land
+U16.26: correct face/copper/mask/paste
+U16: 10 × 18.1 mm closed courtyard, 0.25 mm beyond 9.5 mm land span and 17.6 mm maximum body
+U1–U8: each 32-bit rank has every data bit exactly once
+U1–U8: rank is 4 MiB
+U9–U16: each 32-bit rank has every data bit exactly once
+U9–U16: rank is 4 MiB
++5V: complete and exclusive DRAM supply/OE/write topology
+GND: complete and exclusive DRAM supply/OE/write topology
+WE_N: complete and exclusive DRAM supply/OE/write topology
+Ten separate address nets; no address alias
+Four separate byte CAS nets
+Input unchanged throughout read-only audit: FPM4x8-SIMM.kicad_pcb
+Input unchanged throughout read-only audit: schematic-netlist.xml
+Input unchanged throughout read-only audit: copper-reference-A6.kicad_pcb

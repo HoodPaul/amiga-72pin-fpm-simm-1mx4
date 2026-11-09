@@ -1,0 +1,8 @@
+F_Cu.gtl: L1 front signals
+In1_Cu.g1: L2 ground plane
+In2_Cu.g2: L3 signals and +5V fill
+B_Cu.gbl: L4 rear signals
+
+Four layers; 107.95 x25.4mm;1.2mm nominal; ENIG; no bevel.
+Retaining holes are circles in Edge_Cuts.gm1, not extra drill hits.
+See FABRICATION.md and validation/RELEASE-REVIEW.md before CAM approval.

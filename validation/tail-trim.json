@@ -1,0 +1,550 @@
+[
+  {
+    "uuid": "34b5548e-1d39-4eb3-9558-a914cf4f8215",
+    "net": "/A0",
+    "layer": "B.Cu",
+    "old_start": [
+      205.0,
+      100.54
+    ],
+    "old_end": [
+      206.65,
+      100.54
+    ],
+    "pad_reach_mm": 1.05,
+    "last_join_mm": 0.0,
+    "action": "removed redundant escape inside pad connection"
+  },
+  {
+    "uuid": "3a954e9a-e347-4340-9377-b538dbc01b48",
+    "net": "/A1",
+    "layer": "B.Cu",
+    "old_start": [
+      205.0,
+      101.81
+    ],
+    "old_end": [
+      206.65,
+      101.81
+    ],
+    "pad_reach_mm": 1.05,
+    "last_join_mm": 0.0,
+    "action": "removed redundant escape inside pad connection"
+  },
+  {
+    "uuid": "7f4d7617-bf58-418b-9b7a-1ba0e6cd9e7f",
+    "net": "/A2",
+    "layer": "B.Cu",
+    "old_start": [
+      120.3,
+      103.08
+    ],
+    "old_end": [
+      121.95,
+      103.08
+    ],
+    "pad_reach_mm": 1.05,
+    "last_join_mm": 0.0,
+    "action": "removed redundant escape inside pad connection"
+  },
+  {
+    "uuid": "fdf4f812-ccb1-440b-8d8f-2f9e764a9b5e",
+    "net": "/A2",
+    "layer": "B.Cu",
+    "old_start": [
+      205.0,
+      103.08
+    ],
+    "old_end": [
+      206.65,
+      103.08
+    ],
+    "pad_reach_mm": 1.05,
+    "last_join_mm": 0.0,
+    "action": "removed redundant escape inside pad connection"
+  },
+  {
+    "uuid": "51e371b6-8101-4d3b-91ae-b550305ad3bd",
+    "net": "/A4",
+    "layer": "B.Cu",
+    "old_start": [
+      112.9,
+      105.62
+    ],
+    "old_end": [
+      111.25,
+      105.62
+    ],
+    "pad_reach_mm": 1.05,
+    "last_join_mm": 0.0,
+    "action": "removed redundant escape inside pad connection"
+  },
+  {
+    "uuid": "68d5495f-59c3-44b0-a1c2-7782e4f2d3f0",
+    "net": "/A6",
+    "layer": "B.Cu",
+    "old_start": [
+      112.9,
+      103.08
+    ],
+    "old_end": [
+      111.25,
+      103.08
+    ],
+    "pad_reach_mm": 1.05,
+    "last_join_mm": 0.0,
+    "action": "removed redundant escape inside pad connection"
+  },
+  {
+    "uuid": "779ccda9-2cd6-442b-a719-5a33aa953a17",
+    "net": "/A8",
+    "layer": "F.Cu",
+    "old_start": [
+      192.9,
+      100.54
+    ],
+    "old_end": [
+      191.25,
+      100.54
+    ],
+    "pad_reach_mm": 1.05,
+    "last_join_mm": 0.7095000000000198,
+    "action": "removed redundant escape inside pad connection"
+  },
+  {
+    "uuid": "b8c89dd8-1bf0-42ab-8619-ee281af91511",
+    "net": "/A8",
+    "layer": "B.Cu",
+    "old_start": [
+      112.9,
+      100.54
+    ],
+    "old_end": [
+      111.25,
+      100.54
+    ],
+    "pad_reach_mm": 1.05,
+    "last_join_mm": 0.0,
+    "action": "removed redundant escape inside pad connection"
+  },
+  {
+    "uuid": "6670e901-6246-41c0-ab3e-51f5c825512c",
+    "net": "/A9",
+    "layer": "B.Cu",
+    "old_start": [
+      205.0,
+      95.46
+    ],
+    "old_end": [
+      206.65,
+      95.46
+    ],
+    "pad_reach_mm": 1.05,
+    "last_join_mm": 0.4772000000000104,
+    "action": "removed redundant escape inside pad connection"
+  },
+  {
+    "uuid": "f4f50c48-c84f-4972-97e6-2cb10804d6c6",
+    "net": "/CAS0_N",
+    "layer": "B.Cu",
+    "old_start": [
+      112.9,
+      94.19
+    ],
+    "old_end": [
+      111.25,
+      94.19
+    ],
+    "pad_reach_mm": 1.05,
+    "last_join_mm": 0.0,
+    "action": "removed redundant escape inside pad connection"
+  },
+  {
+    "uuid": "53205bae-1493-415f-9830-800520ab6b13",
+    "net": "/CAS1_N",
+    "layer": "B.Cu",
+    "old_start": [
+      161.3,
+      94.19
+    ],
+    "old_end": [
+      159.65,
+      94.19
+    ],
+    "pad_reach_mm": 1.05,
+    "last_join_mm": 0.0,
+    "action": "removed redundant escape inside pad connection"
+  },
+  {
+    "uuid": "950a260c-7908-4d3f-b160-cf1b73b53ca8",
+    "net": "/CAS2_N",
+    "layer": "B.Cu",
+    "old_start": [
+      124.999999,
+      94.19
+    ],
+    "old_end": [
+      123.349999,
+      94.19
+    ],
+    "pad_reach_mm": 1.05,
+    "last_join_mm": 0.0,
+    "action": "removed redundant escape inside pad connection"
+  },
+  {
+    "uuid": "ccfa343b-b11d-44da-b732-128e989a7d09",
+    "net": "/DQ0",
+    "layer": "B.Cu",
+    "old_start": [
+      120.3,
+      90.38
+    ],
+    "old_end": [
+      121.95,
+      90.38
+    ],
+    "pad_reach_mm": 1.05,
+    "last_join_mm": 0.0,
+    "action": "removed redundant escape inside pad connection"
+  },
+  {
+    "uuid": "9494ead0-14a1-4c73-8519-daa42526d687",
+    "net": "/DQ1",
+    "layer": "B.Cu",
+    "old_start": [
+      120.3,
+      91.65
+    ],
+    "old_end": [
+      121.95,
+      91.65
+    ],
+    "pad_reach_mm": 1.05,
+    "last_join_mm": 0.0,
+    "action": "removed redundant escape inside pad connection"
+  },
+  {
+    "uuid": "a16b61d3-60bb-4b25-b329-51b87609e553",
+    "net": "/DQ10",
+    "layer": "B.Cu",
+    "old_start": [
+      161.3,
+      92.92
+    ],
+    "old_end": [
+      159.65,
+      92.92
+    ],
+    "pad_reach_mm": 1.05,
+    "last_join_mm": 0.0,
+    "action": "removed redundant escape inside pad connection"
+  },
+  {
+    "uuid": "8fc2dbf6-37c8-4bb3-b7b2-1bfc24fb47a8",
+    "net": "/DQ11",
+    "layer": "B.Cu",
+    "old_start": [
+      161.3,
+      91.65
+    ],
+    "old_end": [
+      159.65,
+      91.65
+    ],
+    "pad_reach_mm": 1.05,
+    "last_join_mm": 0.0,
+    "action": "removed redundant escape inside pad connection"
+  },
+  {
+    "uuid": "1c5bc469-7a3d-4c76-8791-3d9c3eca5383",
+    "net": "/DQ12",
+    "layer": "B.Cu",
+    "old_start": [
+      192.9,
+      90.38
+    ],
+    "old_end": [
+      194.55,
+      90.38
+    ],
+    "pad_reach_mm": 1.05,
+    "last_join_mm": 0.0,
+    "action": "removed redundant escape inside pad connection"
+  },
+  {
+    "uuid": "cf5f60b9-584c-4044-b077-b4494500b6f4",
+    "net": "/DQ13",
+    "layer": "B.Cu",
+    "old_start": [
+      192.9,
+      91.65
+    ],
+    "old_end": [
+      194.55,
+      91.65
+    ],
+    "pad_reach_mm": 1.05,
+    "last_join_mm": 0.0,
+    "action": "removed redundant escape inside pad connection"
+  },
+  {
+    "uuid": "2977e771-4142-46c5-b433-71e204711b57",
+    "net": "/DQ14",
+    "layer": "B.Cu",
+    "old_start": [
+      185.5,
+      92.92
+    ],
+    "old_end": [
+      183.85,
+      92.92
+    ],
+    "pad_reach_mm": 1.05,
+    "last_join_mm": 0.0,
+    "action": "removed redundant escape inside pad connection"
+  },
+  {
+    "uuid": "92f8873a-9941-4caf-a2fe-cb33b3269f8f",
+    "net": "/DQ16",
+    "layer": "B.Cu",
+    "old_start": [
+      132.399999,
+      90.38
+    ],
+    "old_end": [
+      134.049999,
+      90.38
+    ],
+    "pad_reach_mm": 1.05,
+    "last_join_mm": 9.999999974352994e-07,
+    "action": "removed redundant escape inside pad connection"
+  },
+  {
+    "uuid": "6b60e5e8-ad5e-4ce6-adbb-2ea0734e9d78",
+    "net": "/DQ17",
+    "layer": "B.Cu",
+    "old_start": [
+      132.399999,
+      91.65
+    ],
+    "old_end": [
+      134.049999,
+      91.65
+    ],
+    "pad_reach_mm": 1.05,
+    "last_join_mm": 9.999999974752427e-07,
+    "action": "removed redundant escape inside pad connection"
+  },
+  {
+    "uuid": "2650f396-4505-4ddf-86c5-5534be0bb951",
+    "net": "/DQ2",
+    "layer": "B.Cu",
+    "old_start": [
+      112.9,
+      92.92
+    ],
+    "old_end": [
+      111.25,
+      92.92
+    ],
+    "pad_reach_mm": 1.05,
+    "last_join_mm": 0.0,
+    "action": "removed redundant escape inside pad connection"
+  },
+  {
+    "uuid": "6916b671-535e-4565-b745-378d05293d10",
+    "net": "/DQ20",
+    "layer": "B.Cu",
+    "old_start": [
+      156.599999,
+      90.38
+    ],
+    "old_end": [
+      158.249999,
+      90.38
+    ],
+    "pad_reach_mm": 1.05,
+    "last_join_mm": 9.999999974302873e-07,
+    "action": "removed redundant escape inside pad connection"
+  },
+  {
+    "uuid": "c6d462f3-7554-4841-9917-54d2afba4f73",
+    "net": "/DQ21",
+    "layer": "B.Cu",
+    "old_start": [
+      156.599999,
+      91.65
+    ],
+    "old_end": [
+      158.249999,
+      91.65
+    ],
+    "pad_reach_mm": 1.05,
+    "last_join_mm": 9.999999974752427e-07,
+    "action": "removed redundant escape inside pad connection"
+  },
+  {
+    "uuid": "97792bb8-d006-4b39-9471-2d629c34fc21",
+    "net": "/DQ24",
+    "layer": "B.Cu",
+    "old_start": [
+      180.8,
+      90.38
+    ],
+    "old_end": [
+      182.45,
+      90.38
+    ],
+    "pad_reach_mm": 1.05,
+    "last_join_mm": 0.0,
+    "action": "removed redundant escape inside pad connection"
+  },
+  {
+    "uuid": "d8b9657c-bc34-4b90-b685-ab3f64603441",
+    "net": "/DQ25",
+    "layer": "B.Cu",
+    "old_start": [
+      180.8,
+      91.65
+    ],
+    "old_end": [
+      182.45,
+      91.65
+    ],
+    "pad_reach_mm": 1.05,
+    "last_join_mm": 0.0,
+    "action": "removed redundant escape inside pad connection"
+  },
+  {
+    "uuid": "4f252c66-ce67-4700-96f7-7f465c690d20",
+    "net": "/DQ27",
+    "layer": "B.Cu",
+    "old_start": [
+      173.4,
+      91.65
+    ],
+    "old_end": [
+      171.75,
+      91.65
+    ],
+    "pad_reach_mm": 1.05,
+    "last_join_mm": 0.0,
+    "action": "removed redundant escape inside pad connection"
+  },
+  {
+    "uuid": "818db1bb-bf76-4d21-8e79-103360b09d5e",
+    "net": "/DQ28",
+    "layer": "B.Cu",
+    "old_start": [
+      205.0,
+      90.38
+    ],
+    "old_end": [
+      206.65,
+      90.38
+    ],
+    "pad_reach_mm": 1.05,
+    "last_join_mm": 0.8026999999999873,
+    "action": "removed redundant escape inside pad connection"
+  },
+  {
+    "uuid": "be5923c6-d3b4-4ee1-8a3f-da42b238a744",
+    "net": "/DQ29",
+    "layer": "B.Cu",
+    "old_start": [
+      205.0,
+      91.65
+    ],
+    "old_end": [
+      206.65,
+      91.65
+    ],
+    "pad_reach_mm": 1.05,
+    "last_join_mm": 0.0,
+    "action": "removed redundant escape inside pad connection"
+  },
+  {
+    "uuid": "e722715a-ab70-4691-96a1-f11a714ec3b1",
+    "net": "/DQ4",
+    "layer": "B.Cu",
+    "old_start": [
+      144.499999,
+      90.38
+    ],
+    "old_end": [
+      146.149999,
+      90.38
+    ],
+    "pad_reach_mm": 1.05,
+    "last_join_mm": 9.999999974752427e-07,
+    "action": "removed redundant escape inside pad connection"
+  },
+  {
+    "uuid": "494beb77-8f4a-43e1-a1fd-6633a72d2d76",
+    "net": "/DQ5",
+    "layer": "B.Cu",
+    "old_start": [
+      144.499999,
+      91.65
+    ],
+    "old_end": [
+      146.149999,
+      91.65
+    ],
+    "pad_reach_mm": 1.05,
+    "last_join_mm": 9.999999974752427e-07,
+    "action": "removed redundant escape inside pad connection"
+  },
+  {
+    "uuid": "ab3f8a7e-0968-4ef6-bb41-f7bceab3a6be",
+    "net": "/DQ7",
+    "layer": "B.Cu",
+    "old_start": [
+      137.099999,
+      91.65
+    ],
+    "old_end": [
+      135.449999,
+      91.65
+    ],
+    "pad_reach_mm": 1.05,
+    "last_join_mm": 0.0,
+    "action": "removed redundant escape inside pad connection"
+  },
+  {
+    "uuid": "38fe9465-5cfd-4258-b357-ab9a89047938",
+    "net": "/REAR_LO_N",
+    "layer": "B.Cu",
+    "old_start": [
+      192.9,
+      94.19
+    ],
+    "old_end": [
+      194.55,
+      94.19
+    ],
+    "pad_reach_mm": 1.05,
+    "last_join_mm": 1.2978999999999983,
+    "action": "trimmed to last branch",
+    "new_end": [
+      194.1979,
+      94.19
+    ]
+  },
+  {
+    "uuid": "3dcf05b5-7e55-4d30-afb0-8af4a1714004",
+    "net": "/WE_N",
+    "layer": "B.Cu",
+    "old_start": [
+      205.0,
+      92.92
+    ],
+    "old_end": [
+      206.65,
+      92.92
+    ],
+    "pad_reach_mm": 1.05,
+    "last_join_mm": 0.0,
+    "action": "removed redundant escape inside pad connection"
+  }
+]
