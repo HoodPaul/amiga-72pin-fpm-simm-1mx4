@@ -27,10 +27,13 @@ The current silkscreen uses JMC branding only, a generic FPM title, and pin/face
 
 ## Downloads and validation
 
-The [X1 prototype release](https://github.com/HoodPaul/72pin-fpm-simm-1mx4/releases/tag/X1) provides the full KiCad project ZIP and the JLCPCB bare-board fabrication ZIP.
+The [X1 prototype release](https://github.com/HoodPaul/amiga-72pin-fpm-simm-1mx4/releases/tag/X1) provides the full KiCad project ZIP and the JLCPCB bare-board fabrication ZIP.
 
+- [JLCPCB bare-board ZIP](manufacturing/FPM4x8-SIMM-X1-JLCPCB.zip) · Use this archive for the bare-board upload.
+- [Fabrication guide](FABRICATION.md) and [release review](validation/RELEASE-REVIEW.md) · Read both before approving CAM.
+- [Schematic PDF](previews/FPM4x8-SIMM-schematic.pdf) and [assembly guide](ASSEMBLY.md) · Check the circuit and component placement for your chosen capacity.
 
-Use `manufacturing/FPM4x8-SIMM-X1-JLCPCB.zip` for JLCPCB bare-board upload. Read `FABRICATION.md` and `validation/RELEASE-REVIEW.md` before approving CAM. This repository includes the native KiCad source, local libraries, both BOMs, a schematic PDF and populated and unpopulated board previews.
+The repository also includes the native KiCad source, local libraries, both bills of materials and populated and unpopulated board previews.
 
 Final CAD results: zero unrouted connections, shorts, spacing violations or dangling tracks/vias. Schematic ERC is clear and the independent mapping/mechanical audit passes 2,478 assertions. The inherited 144 contact-edge findings and 22 unused-contact parity warnings remain explicitly documented. This is a new hardware prototype, not a tested replacement.
 
@@ -87,3 +90,10 @@ You may make this board or have it made for **personal and non-commercial use on
 ## Attribution
 
 Project collaboration: **Paul, UK Computing Limited; Jon, JMC Electronics; and AI assistance through Codex**. Revision X1 carries only the JMC logo. Please keep it in its existing upper-right position on shared versions and manufactured boards, and retain the project and template credits. The connector geometry comes from the [A7 project](https://github.com/HoodPaul/amiga-72pin-fpm-simm) and the original [wiretap-retro template](https://github.com/wiretap-retro/72-pin-SIMM-KiCAD-Template). See [attribution and supplied artwork](NOTICE.md).
+
+## Related projects
+
+- [A7 SIMM for 1M × 16 DRAMs](https://github.com/HoodPaul/amiga-72pin-fpm-simm) · Compare the two-chip and four-chip layouts and read the initial A4000D test results.
+- [Amiga 4000D IDE expansion](https://github.com/HoodPaul/amiga-4000d-ide-expansion) · Explore a storage expansion for the A4000 desktop.
+
+[Browse all our public Amiga projects on GitHub](https://github.com/search?q=user%3AHoodPaul+topic%3Aamiga+fork%3Atrue+is%3Apublic&type=repositories)

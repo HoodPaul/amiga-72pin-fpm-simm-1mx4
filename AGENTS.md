@@ -2,7 +2,7 @@
 
 ## Project context
 
-- Repository: `HoodPaul/72pin-fpm-simm-1mx4`, default branch `main`.
+- Repository: `HoodPaul/amiga-72pin-fpm-simm-1mx4`, default branch `main`.
 - Purpose: replace damaged 72-pin FPM SIMMs and reuse working DRAM chips recovered from them.
 - Baseline: the JMC-only X1 package from 9 November 2026. Open `FPM4x8-SIMM.kicad_pro` in KiCad 9 or newer.
 - Start with `README.md` for project status and donor part requirements. Use `ASSEMBLY.md` and the capacity-specific BOM under `variants/` for population. Read `FABRICATION.md` and `validation/RELEASE-REVIEW.md` before using manufacturing outputs.
