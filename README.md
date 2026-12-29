@@ -1,6 +1,6 @@
-# FPM4x8 SIMM, revision X1
+# Amiga 72-pin FPM SIMM (1M×4)
 
-A four-layer, 72-pin, 32-bit non-parity FPM SIMM for replacing damaged modules and reusing working **1M × 4 DRAMs** recovered from them. Populate eight chips on the front for **4 MB**, or eight on each face for **8 MB**. This is a separate design from the four-chip HY5118160-based A7 module.
+This four-layer, 32-bit non-parity SIMM reuses working **1M×4 fast page mode (FPM) DRAM chips** from damaged modules. On **Rev X1**, eight chips on the front give **4 MB**. Fitting eight more on the back gives **8 MB** on the same PCB.
 
 > [!WARNING]
 > **Hobbyist project. Build and use at your own risk.**
@@ -9,9 +9,9 @@ A four-layer, 72-pin, 32-bit non-parity FPM SIMM for replacing damaged modules a
 >
 > Please read the full [Disclaimer and Safety Notice](DISCLAIMER.md) before proceeding.
 
-The connector geometry and 107.95 × 25.4 mm outline come from the established [Amiga 72-pin FPM SIMM project](https://github.com/HoodPaul/amiga-72pin-fpm-simm), reviewed at commit `b6bf8ff9898979521396618cf54d43f41eb394d4`. The copper is newly designed for the twenty-lead donor packages. The finished thickness remains nominally **1.2 mm**.
+The connector geometry and 107.95 × 25.4 mm outline come from the established [Amiga 72-pin FPM SIMM (1M×16)](https://github.com/HoodPaul/amiga-72pin-fpm-simm), reviewed at commit `b6bf8ff9898979521396618cf54d43f41eb394d4`. The copper is newly designed for the twenty-lead donor packages. The finished thickness remains nominally **1.2 mm**.
 
-**Prototype status:** this circuit/layout has not been tested in hardware. The successful A7 test does not validate the new DRAM family, increased loading or new routing. Read the supplied validation reports and fabrication release notes before ordering.
+**Prototype status:** this circuit/layout has not been tested in hardware. The initial A4000D test covered only the 1M×16 design (Rev A7). The 1M×4 design needs separate tests for its different DRAMs, higher electrical load and new routing. Read the supplied validation reports and fabrication release notes before ordering.
 
 The current silkscreen uses JMC branding only, a generic FPM title, and pin/face labels on both sides. The JMC logo has equal 0.65 mm clearance from the upper and right board edges.
 
@@ -108,11 +108,11 @@ You may make this board or have it made for **personal and non-commercial use on
 
 ## Attribution
 
-Project collaboration: **Paul, UK Computing Limited; Jon, JMC Electronics; and AI assistance through Codex**. Revision X1 carries only the JMC logo. Please keep it in its existing upper-right position on shared versions and manufactured boards, and retain the project and template credits. The connector geometry comes from the [A7 project](https://github.com/HoodPaul/amiga-72pin-fpm-simm) and the original [wiretap-retro template](https://github.com/wiretap-retro/72-pin-SIMM-KiCAD-Template). See [attribution and supplied artwork](NOTICE.md).
+Project collaboration: **Paul, UK Computing Limited; Jon, JMC Electronics; and AI assistance through Codex**. Revision X1 carries only the JMC logo. Please keep it in its existing upper-right position on shared versions and manufactured boards, and retain the project and template credits. The connector geometry comes from the [1M×16 design (Rev A7)](https://github.com/HoodPaul/amiga-72pin-fpm-simm) and the original [wiretap-retro template](https://github.com/wiretap-retro/72-pin-SIMM-KiCAD-Template). See [attribution and supplied artwork](NOTICE.md).
 
 ## Related projects
 
-- [A7 SIMM for 1M × 16 DRAMs](https://github.com/HoodPaul/amiga-72pin-fpm-simm) · Compare the two-chip and four-chip layouts and read the initial A4000D test results.
+- [Amiga 72-pin FPM SIMM (1M×16)](https://github.com/HoodPaul/amiga-72pin-fpm-simm) · Rev A7 uses two or four chips. See the initial Amiga 4000D test results for both capacities.
 - [Amiga 4000D IDE expansion](https://github.com/HoodPaul/amiga-4000d-ide-expansion) · Explore a storage expansion for the A4000 desktop.
 
 [Browse all our public Amiga projects on GitHub](https://github.com/search?q=user%3AHoodPaul+topic%3Aamiga+fork%3Atrue+is%3Apublic&type=repositories)
