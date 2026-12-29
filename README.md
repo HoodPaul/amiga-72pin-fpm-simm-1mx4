@@ -9,7 +9,7 @@ This four-layer, 32-bit non-parity SIMM reuses working **1M×4 fast page mode (F
 >
 > Please read the full [Disclaimer and Safety Notice](DISCLAIMER.md) before proceeding.
 
-The connector geometry and 107.95 × 25.4 mm outline come from the established [Amiga 72-pin FPM SIMM (1M×16)](https://github.com/HoodPaul/amiga-72pin-fpm-simm), reviewed at commit `b6bf8ff9898979521396618cf54d43f41eb394d4`. The copper is newly designed for the twenty-lead donor packages. The finished thickness remains nominally **1.2 mm**.
+The connector geometry and 107.95 × 25.4 mm outline come from the established [Amiga 72-pin FPM SIMM (1M×16)](https://github.com/HoodPaul/amiga-72pin-fpm-simm-1mx16), reviewed at commit `b6bf8ff9898979521396618cf54d43f41eb394d4`. The copper is newly designed for the twenty-lead donor packages. The finished thickness remains nominally **1.2 mm**.
 
 **Prototype status:** this circuit/layout has not been tested in hardware. The initial A4000D test covered only the 1M×16 design (Rev A7). The 1M×4 design needs separate tests for its different DRAMs, higher electrical load and new routing. Read the supplied validation reports and fabrication release notes before ordering.
 
@@ -108,11 +108,11 @@ You may make this board or have it made for **personal and non-commercial use on
 
 ## Attribution
 
-Project collaboration: **Paul, UK Computing Limited; Jon, JMC Electronics; and AI assistance through Codex**. Revision X1 carries only the JMC logo. Please keep it in its existing upper-right position on shared versions and manufactured boards, and retain the project and template credits. The connector geometry comes from the [1M×16 design (Rev A7)](https://github.com/HoodPaul/amiga-72pin-fpm-simm) and the original [wiretap-retro template](https://github.com/wiretap-retro/72-pin-SIMM-KiCAD-Template). See [attribution and supplied artwork](NOTICE.md).
+Project collaboration: **Paul, UK Computing Limited; Jon, JMC Electronics; and AI assistance through Codex**. Revision X1 carries only the JMC logo. Please keep it in its existing upper-right position on shared versions and manufactured boards, and retain the project and template credits. The connector geometry comes from the [1M×16 design (Rev A7)](https://github.com/HoodPaul/amiga-72pin-fpm-simm-1mx16) and the original [wiretap-retro template](https://github.com/wiretap-retro/72-pin-SIMM-KiCAD-Template). See [attribution and supplied artwork](NOTICE.md).
 
 ## Related projects
 
-- [Amiga 72-pin FPM SIMM (1M×16)](https://github.com/HoodPaul/amiga-72pin-fpm-simm) · Rev A7 uses two or four chips. See the initial Amiga 4000D test results for both capacities.
+- [Amiga 72-pin FPM SIMM (1M×16)](https://github.com/HoodPaul/amiga-72pin-fpm-simm-1mx16) · Rev A7 uses two or four chips. See the initial Amiga 4000D test results for both capacities.
 - [Amiga 4000D IDE expansion](https://github.com/HoodPaul/amiga-4000d-ide-expansion) · Explore a storage expansion for the A4000 desktop.
 
 [Browse all our public Amiga projects on GitHub](https://github.com/search?q=user%3AHoodPaul+topic%3Aamiga+fork%3Atrue+is%3Apublic&type=repositories)

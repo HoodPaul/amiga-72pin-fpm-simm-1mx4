@@ -8,7 +8,7 @@ Reviewed 9 November 2026.
 | [NEC uPD424400 manufacturer scan](https://wakamatsu.biz/uPD424400.pdf), PDF pages 1,2,4,26 | Electrical compatibility and maximum SOJ package envelope; LA package family |
 | [Hyundai HYM532100A 4MB module scan](https://datasheet.datasheetarchive.com/originals/scans/Scans-101/DSAIHSC000142489.pdf), page 2 | RAS/CAS byte groups, OE grounded, 0.22µF per chip and4MB presence detect |
 | [Hyundai HYM532200A 8MB module scan](https://datasheet.datasheetarchive.com/originals/scans/Scans-060/DSA2IH0067142.pdf), page 2 | Two-rank wiring and8MB presence detect |
-| [Existing SIMM repository](https://github.com/HoodPaul/amiga-72pin-fpm-simm), b6bf8ff9898979521396618cf54d43f41eb394d4 | Exact connector/outline reference, rear-rank links, capacitor choice, artwork and manufacturing history |
+| [Existing SIMM repository](https://github.com/HoodPaul/amiga-72pin-fpm-simm-1mx16), b6bf8ff9898979521396618cf54d43f41eb394d4 | Exact connector/outline reference, rear-rank links, capacitor choice, artwork and manufacturing history |
 | [JLCPCB rigid PCB capabilities](https://jlcpcb.com/capabilities/Capabilities) | Verification that four layers,1.2mm,0.20mm traces/spacing and0.60/0.30mm vias are within the listed manufacturing range |
 
 The links above point to the original manufacturer scans.
