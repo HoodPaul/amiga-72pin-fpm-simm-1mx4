@@ -17,13 +17,17 @@ The current silkscreen uses JMC branding only, a generic FPM title, and pin/face
 
 ## Board preview
 
+The KiCad renders show the bare X1 board with black solder mask, white silkscreen and gold pads.
+
 **Front** · Eight DRAM positions for the 4 MB build.
 
-![Front of the X1 SIMM PCB, showing the JMC logo and pin labels](previews/appearance-front.png)
+![Front of the X1 SIMM PCB, showing the JMC logo and pin labels](previews/kicad-front.png)
 
 **Rear** · Eight additional DRAM positions for the 8 MB build.
 
-![Rear of the X1 SIMM PCB, showing population and link settings](previews/appearance-rear.png)
+![Rear of the X1 SIMM PCB, showing population and link settings](previews/kicad-rear.png)
+
+[Front layout drawing](previews/appearance-front.png) · [Rear layout drawing](previews/appearance-rear.png)
 
 ## Downloads and validation
 
