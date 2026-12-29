@@ -15,6 +15,21 @@ The connector geometry and 107.95 × 25.4 mm outline come from the established [
 
 The current silkscreen uses JMC branding only, a generic FPM title, and pin/face labels on both sides. The JMC logo has equal 0.65 mm clearance from the upper and right board edges.
 
+## Damaged donor SIMMs
+
+Both 72-pin SIMMs have discoloured edge contacts. The damage is clearest on the upper half of the right-hand module. We designed the X1 PCB to reuse working 1M × 4 DRAMs recovered from damaged SIMMs.
+
+| Original donor modules | Rev X1 assembly drawing |
+| --- | --- |
+| <a href="references/donor-modules.png"><img src="references/donor-modules.png" width="200" alt="Two damaged 72-pin SIMMs with blue-green discolouration on the edge contacts. NEC chips on the left and Hyundai chips on the right."></a> | <a href="previews/board-preview.png"><img src="previews/board-preview.png" width="645" alt="Rev X1 front and rear layouts with eight DRAM positions on each face."></a> |
+
+- **Left** · Eight visible NEC UK chips marked `424400-70`. The short marking leaves the full NEC part suffix unconfirmed.
+- **Right** · A Hyundai module labelled `IBM 4M 70NS`, with `HY514400AJ-70` chips. The marking is split across two lines.
+
+The drawing shows the **8 MB** layout with both faces populated. The **4 MB** build uses the eight front positions only. The donor chips have no recorded test results. The X1 prototype still awaits hardware testing.
+
+[Full-size donor photograph](references/donor-modules.png) · [Full-size assembly drawing](previews/board-preview.png) · [Donor requirements](#donor-parts)
+
 ## Board preview
 
 The KiCad renders show the bare X1 board with black solder mask, white silkscreen and gold pads.
@@ -54,7 +69,7 @@ The X1 schematic is arranged with host interface, rear-rank links, presence-dete
 | Hyundai HY514400AJ-70 | 1M × 4, 5 V ±10%, fast-page mode, 70 ns, 1024 refresh cycles per 16 ms, 20/26-position 300 mil SOJ |
 | NEC uPD424400LA-70 family | Same organisation, voltage, FPM mode, refresh and common pinout; confirm the exact recovered package and full part marking |
 
-The photograph shows NEC markings read as **424400-70** and Hyundai **HY514400AJ-70**. The shortened NEC top marking does not itself identify every ordering suffix. Confirm each recovered package has the stated twenty leads and matches the supplied footprint before fitting. Date/batch markings such as 9440MSM16 and 9508B are not speed grades.
+Check each recovered package against the [donor photograph](#damaged-donor-simms) and the manufacturer’s data sheet. Confirm the full part marking, twenty leads and footprint before fitting. Read the speed grade from the `-70` suffix. The other markings, including `9440MSM16` and `9508B`, are date or batch codes.
 
 One chip stores 4 Mbit, equivalent to 0.5 MB. Eight chips form one 32-bit 4 MB rank; sixteen form two ranks and 8 MB. These are **5 V** modules. The design is for FPM chips, not similarly named EDO or low-voltage substitutes.
 

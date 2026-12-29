@@ -11,6 +11,14 @@ Reviewed 9 November 2026.
 | [Existing SIMM repository](https://github.com/HoodPaul/amiga-72pin-fpm-simm), b6bf8ff9898979521396618cf54d43f41eb394d4 | Exact connector/outline reference, rear-rank links, capacitor choice, artwork and manufacturing history |
 | [JLCPCB rigid PCB capabilities](https://jlcpcb.com/capabilities/Capabilities) | Verification that four layers,1.2mm,0.20mm traces/spacing and0.60/0.30mm vias are within the listed manufacturing range |
 
-Manufacturer documents were inspected as original scans. They are linked rather than redistributed. The NEC photograph appears to read424400-70, not42440-70. Date/batch markings do not establish full part provenance or recovered-chip health.
+The links above point to the original manufacturer scans.
 
-The combined package envelope used is17.60mm body length,8.67mm maximum outside lead span and3.76mm maximum height. The project land pattern uses2.1×0.7mm pads at±3.7mm row centres and1.27mm pitch, with physical positions6–8 and19–21 absent. This is a derived hand-assembly land pattern, not a manufacturer-published recommended footprint.
+## Donor photograph
+
+The [two damaged SIMMs](references/donor-modules.png) show the reason for the replacement board. The NEC UK devices on the left read `424400-70`. The Hyundai devices on the right show `HY514400A` and `J-70` on separate lines. The right-hand module carries an IBM 4M 70NS label.
+
+The photograph shows the condition of the contacts. The NEC ordering suffix and the electrical condition of the chips remain unconfirmed. See the [X1 assembly drawing](previews/board-preview.png) and [donor recovery checks](ASSEMBLY.md#recover-and-fit-the-components).
+
+## Package dimensions
+
+The design allows for a 17.60 mm body length, an 8.67 mm maximum outside lead span and a 3.76 mm maximum height. The project uses 2.1 × 0.7 mm pads at ±3.7 mm row centres and 1.27 mm pitch, with physical positions 6–8 and 19–21 absent. The team derived this land pattern for hand assembly. It has no published manufacturer recommendation.
