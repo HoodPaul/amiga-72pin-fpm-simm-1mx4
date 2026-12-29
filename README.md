@@ -2,6 +2,13 @@
 
 A four-layer, 72-pin, 32-bit non-parity FPM SIMM for replacing damaged modules and reusing working **1M × 4 DRAMs** recovered from them. Populate eight chips on the front for **4 MB**, or eight on each face for **8 MB**. This is a separate design from the four-chip HY5118160-based A7 module.
 
+> [!WARNING]
+> **Hobbyist project. Build and use at your own risk.**
+>
+> Developed with AI assistance under human guidance. Designs may contain errors or untested revisions. Always independently verify before manufacturing, assembling or connecting to valuable hardware.
+>
+> Please read the full [Disclaimer and Safety Notice](DISCLAIMER.md) before proceeding.
+
 The connector geometry and 107.95 × 25.4 mm outline come from the established [Amiga 72-pin FPM SIMM project](https://github.com/HoodPaul/amiga-72pin-fpm-simm), reviewed at commit `b6bf8ff9898979521396618cf54d43f41eb394d4`. The copper is newly designed for the twenty-lead donor packages. The finished thickness remains nominally **1.2 mm**.
 
 **Prototype status:** this circuit/layout has not been tested in hardware. The successful A7 test does not validate the new DRAM family, increased loading or new routing. Read the supplied validation reports and fabrication release notes before ordering.
@@ -73,6 +80,10 @@ See [FABRICATION.md](FABRICATION.md) for intended JLCPCB settings. The release r
 
 The schematic generator is `source/build_schematic.py`. It rewrites only schematic, local symbols, mapping and population files. `source/check_schematic.py` compares a fresh KiCad XML netlist with the design map and verifies the device, bank and PD mappings. Neither tool tests donor-chip health or hardware timing.
 
+## Reproduction
+
+You may make this board or have it made for **personal and non-commercial use only**. We charge no licence fee. Please [contact us](https://ukcomputing.co.uk/contact-us/) for permission before selling boards or kits or making any other commercial use of the design. See the [reproduction terms](NOTICE.md#permission-to-reproduce).
+
 ## Attribution
 
-Project collaboration: Paul of UK Computing Limited, Jon of JMC Electronics and AI assistance through Codex. The original connector/template credit is [wiretap-retro/72-pin-SIMM-KiCAD-Template](https://github.com/wiretap-retro/72-pin-SIMM-KiCAD-Template). Retain the original project's `NOTICE.md`, supplied artwork and template attribution. No new project licence is assigned here.
+Project collaboration: **Paul, UK Computing Limited; Jon, JMC Electronics; and AI assistance through Codex**. Revision X1 carries only the JMC logo. Please keep it in its existing upper-right position on shared versions and manufactured boards, and retain the project and template credits. The connector geometry comes from the [A7 project](https://github.com/HoodPaul/amiga-72pin-fpm-simm) and the original [wiretap-retro template](https://github.com/wiretap-retro/72-pin-SIMM-KiCAD-Template). See [attribution and supplied artwork](NOTICE.md).
